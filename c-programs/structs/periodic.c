@@ -9,7 +9,7 @@
 #include <stdlib.h>
 #include <string.h>
 
-#define NUMELEM 111
+#define NUMELEM 4
 #define NUMTRONS 7
 
 // class types
@@ -42,71 +42,18 @@ void printElement(struct element e) {
 
 }
 
-int main(void) {
-    int nullInt = -1;
+int main(void)
+{
+    struct element eList[] = {
+        {1, "Hydrogen", "H", NONMETAL, 1.00794, {1,0,0,0,0,0,0}},
+        {2, "Helium", "He", NOBLEGAS, 4.002602, {2,0,0,0,0,0,0}},
+        {3, "Lithium", "Li", ALKALIMETAL, 6.941, {2,1,0,0,0,0,0}},
+        {4, "Beryllium" ,"Be", ALKALIEARTHMETAL, 9.012182, {2,2,0,0,0,0,0}},
+    };
 
-    // open csv
-    FILE *fp = fopen("periodic-table.csv", "r");
-
-    struct element temp = {nullInt, "NULL", "NULL", "NULL", nullInt, {0, 0, 0, 0, 0, 0, 0}};
-
-    if (fp == NULL)
+    for (int x = 0; x < NUMELEM; x++)
     {
-        printf("Unable to open file\n");
-        return 1;
-    }
-
-    // iterate over file lines
-    char buf[1024];
-    while (fgets(buf, 1024, fp)) {
-        // i couldn't get fscanf to work :(
-        // split line into field and iterate
-        char *field = strtok(buf, ",");
-        for (int i = 0; field; i++) {
-
-            switch (i % 12)
-            {
-                case 0:
-                    temp.atomicNum = atoi(field);
-                    break;
-                case 1:
-                    temp.name = field;
-                    break;
-                case 2:
-                    temp.symbol = field;
-                    break;
-                case 3:
-                    temp.elemClass = field;
-                    break;
-                case 4:
-                    temp.weight = atof(field);
-                    break;
-                case 5:
-                    temp.shelltrons[0] = atoi(field);
-                    break;
-                case 6:
-                    temp.shelltrons[1] = atoi(field);
-                    break;
-                case 7:
-                    temp.shelltrons[2] = atoi(field);
-                    break;
-                case 8:
-                    temp.shelltrons[3] = atoi(field);
-                    break;
-                case 9:
-                    temp.shelltrons[4] = atoi(field);
-                    break;
-                case 10:
-                    temp.shelltrons[5] = atoi(field);
-                    break;
-                case 11:
-                    temp.shelltrons[6] = atoi(field);
-                    break;
-                default: continue;
-            }
-            field = strtok(NULL, ",");
-        }
-        printElement(temp);
+        printElement(eList[x]);
     }
 
 }

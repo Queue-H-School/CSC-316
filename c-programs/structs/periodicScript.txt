@@ -1,0 +1,12 @@
+Script started on 2026-11-17 16:27:13-05:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="178" LINES="13"]
+]0;qh5444a@ip-172-31-31-14:~/structs[?2004h[qh5444a@ip-172-31-31-14 structs]$ ./periodic 
+[?2004lcd
+  1    Hydrogen              H      Non Metal                   1.007940	 1   0   0   0   0   0   0  
+  2    Helium                He     Noble Gas                   4.002602	 2   0   0   0   0   0   0  
+  3    Lithium               Li     Alkali Metal                6.941000	 2   1   0   0   0   0   0  
+  4    Beryllium             Be     Alkali Earth Metal          9.012182	 2   2   0   0   0   0   0
+]0;qh5444a@ip-172-31-31-14:~/structs[?2004h[qh5444a@ip-172-31-31-14 structs]$ exit
+[?2004l
+exit
+
+Script done on 2026-11-17 16:28:36-05:00 [COMMAND_EXIT_CODE="0"]
