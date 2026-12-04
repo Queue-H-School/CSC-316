@@ -23,6 +23,8 @@
 #define BUFFER 1024
 #define FILENAME "musicsampleminiCSV.csv"
 
+#define PRINTFORMAT "%-32s\t%-20s\t%-50s\t%-4s\t%-20s\t%s\n"
+
 struct Song
 {
     char *title;
@@ -42,4 +44,10 @@ struct Song *parseLine(char buf[]);
 void printSong(struct Song *song);
 void printSongList(struct Song *head);
 void printSummary();
+
+int startSearch(struct Song *head);
+int searchByYear(struct Song *head);
+int searchByTitle(struct Song *head);
+int searchByArtist(struct Song *head);
+int searchByGenre(struct Song *head);
 
