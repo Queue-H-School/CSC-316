@@ -13,7 +13,7 @@ int main(int argc, char *argv[])
         exit(EXIT_FAILURE);
     }
 
-    if ((fp = fopen(argv[1], "r")) == NULL)
+    if ((fp = fopen(argv[1], "w")) == NULL)
     {
         printf("%s cannot be opened\n", argv[1]);
         exit(EXIT_FAILURE);

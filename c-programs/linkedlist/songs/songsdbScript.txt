@@ -1,0 +1,1392 @@
+Script started on 2026-12-13 14:29:11-05:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="181" LINES="35"]
+]0;qh5444a@ip-172-31-31-14:~/songs[?2004h[qh5444a@ip-172-31-31-14 songs]$ valgrind --track-d[Kfds=yes ./songsdb 
+[?2004l==234955== Memcheck, a memory error detector
+==234955== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==234955== Using Valgrind-3.19.0 and LibVEX; rerun with -h for copyright info
+==234955== Command: ./songsdb
+==234955== 
+Read in 4598 songs.
+
+Longest Song: 1598
+Shortest Song: 1
+Oldest Song: 1926
+Newest Song: 2010
+
+Enter 1 to search on year, 2 to search on title, 3 to search on artist, 4 to search on genre, and 0 to stop: 1
+
+You chose to search by year. The dates range from 1926 to 2010.
+Enter the oldest year you would like to search: 1900
+Enter the newest year you would like to search: 198 01  20
+You chose to search 1900-1920:
+
+Sorry, that date range is invalid==234955== 
+==234955== FILE DESCRIPTORS: 4 open (3 std) at exit.
+==234955== Open file descriptor 3: musicsampleCSV.csv
+==234955==    at 0x495FF0B: open (in /usr/lib64/libc.so.6)
+==234955==    by 0x48E4A85: _IO_file_open (in /usr/lib64/libc.so.6)
+==234955==    by 0x48E4C5A: _IO_file_fopen@@GLIBC_2.2.5 (in /usr/lib64/libc.so.6)
+==234955==    by 0x48D892C: __fopen_internal (in /usr/lib64/libc.so.6)
+==234955==    by 0x40121C: main (in /home/qh5444a/songs/songsdb)
+==234955== 
+==234955== 
+==234955== HEAP SUMMARY:
+==234955==     in use at exit: 472 bytes in 1 blocks
+==234955==   total heap usage: 22,994 allocs, 22,993 frees, 587,200 bytes allocated
+==234955== 
+==234955== LEAK SUMMARY:
+==234955==    definitely lost: 0 bytes in 0 blocks
+==234955==    indirectly lost: 0 bytes in 0 blocks
+==234955==      possibly lost: 0 bytes in 0 blocks
+==234955==    still reachable: 472 bytes in 1 blocks
+==234955==         suppressed: 0 bytes in 0 blocks
+==234955== Rerun with --leak-check=full to see details of leaked memory
+==234955== 
+==234955== For lists of detected and suppressed errors, rerun with: -s
+==234955== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+]0;qh5444a@ip-172-31-31-14:~/songs[?2004h[qh5444a@ip-172-31-31-14 songs]$ valgrind --track-fds=yes ./songsdb 
+[?2004l==234973== Memcheck, a memory error detector
+==234973== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==234973== Using Valgrind-3.19.0 and LibVEX; rerun with -h for copyright info
+==234973== Command: ./songsdb
+==234973== 
+Read in 4598 songs.
+
+Longest Song: 1598
+Shortest Song: 1
+Oldest Song: 1926
+Newest Song: 2010
+
+Enter 1 to search on year, 2 to search on title, 3 to search on artist, 4 to search on genre, and 0 to stop: 1
+
+You chose to search by year. The dates range from 1926 to 2010.
+Enter the oldest year you would like to search: 1950
+Enter the newest year you would like to search: 1975
+You chose to search 1950-1975:
+
+
+Title                           	Artist              	Album                                             	Year	Tags                	Tempo 	Duration
+-----                           	------              	-----                                             	----	----                	----- 	--------
+Journey To Love                 	Stanley Clarke      	The Bass-ic Collection                            	1975	jazz funk           	84    	282     
+Lonely Street                   	Boots Randolph      	Boots Randolph's Yakety Sax!                      	1963	instrumental rock   	101   	150     
+He Will Break Your Heart        	Jerry Butler        	Spotlight On Jerry Butler                         	1960	chicago soul        	87    	167     
+(The Best Part Of) Breakin' Up  	The Ronettes        	Phil Spector's Wall Of Sound Retrospective Phillies Sound 1961-1996	1964	brill building pop  	106   	182     
+Canto Triste                    	Edu Lobo            	Meia-Noite                                        	1967	brazilian pop music 	84    	309     
+Down On Me                      	Janis Joplin        	ANTHOLOGY                                         	1972	blues-rock          	137   	183     
+Evil Woman                      	Spooky Tooth        	That Was Only Yesterday - An Introduction To      	1969	blues-rock          	142   	545     
+Watermelon Man                  	Mongo Santamaria    	Montreux Heat!                                    	1963	latin jazz          	131   	428     
+Occasional Rain                 	Terry Callier       	Lifestyle2 - Acoustic Vol 2                       	1972	soul jazz           	125   	243     
+Nana                            	Mario Telles        	Mario Telles                                      	1962	samba               	97    	212     
+We've Only Just Begun (LP Version)	Young-Holt Unlimited	Born Again                                        	1971	soul jazz           	156   	266     
+Stranded In The Jungle          	The New York Dolls  	20th Century Masters: The Millennium Collection: Best Of The New York Dolls	1974	glam rock           	88    	245     
+Quand j'improvise sur mon piano 	Jacques Higelin     	Chante Higelin et Vian                            	1973	chanson             	120   	163     
+Framed                          	The Sensational Alex Harvey Band	Zalvation                                         	1972	glam rock           	92    	536     
+Room At The Bottom              	Vince Guaraldi      	Jazz Impressions                                  	1964	latin jazz          	74    	270     
+Once I Had A Woman              	Jimi Hendrix        	Blues                                             	1975	blues-rock          	86    	469     
+Wichita Lineman (LP Version)    	Young-Holt Unlimited	Mellow Dreamin'                                   	1970	soul jazz           	98    	243     
+Be Careful With A Fool          	Johnny Winter       	The Best Of Johnny Winter                         	1969	blues-rock          	103   	315     
+Neon Rainbow                    	The Box Tops        	The Letter/Neon Rainbow                           	1967	blue-eyed soul      	117   	177     
+Sister Sue                      	Commander Cody & His Lost Planet Airmen	Sea Cruise                                        	1973	country rock        	182   	162     
+Quiet Nights Of Quiet Stars [Corcovado] [The Frank Sinatra Collection]	Frank Sinatra       	Francis Albert Sinatra & Antonio Carlos Jobim     	1967	bossa nova          	107   	166     
+Hey Joe                         	The Creation        	Our Music Is Red  - With Purple Flashes           	1967	freakbeat           	85    	250     
+Year 3_000 Blues (2002 Digital Remaster)	Ten Years After     	Cricklewood Green                                 	1970	blues-rock          	106   	145     
+Packed Up And Took My Mind      	Little Milton       	Stax: The Soul Of Hip-Hop                         	1975	electric blues      	141   	278     
+Hold On I'm A Comin' (Album Version)	Bill Cosby          	Bill Cosby Sings Hooray For The Salvation Army Band!	1968	comedy              	117   	156     
+Too Big                         	Suzi Quatro         	The Very Best Of                                  	1974	glam rock           	114   	200     
+Corcovado                       	Vince Guaraldi      	The Latin Side Of Vince Guaraldi                  	1964	latin jazz          	124   	201     
+Watermelon Man                  	Albert King         	Live Wire/Blues Power                             	1968	electric blues      	152   	244     
+L'Aventurier                    	Jacques Dutronc     	En Vogue                                          	1969	chanson             	98    	151     
+Aphrodite (1999 Digital Remaster)	The Edgar Broughton Band	Sing Brother Sing                                 	1970	protopunk           	100   	245     
+I'd Rather Have Jesus           	Loretta Lynn        	The Gospel Spirit                                 	1965	honky tonk          	79    	161     
+Rosalita (Come Out Tonight)     	Bruce Springsteen   	Hammersmith Odeon_ London '75                     	1973	heartland rock      	167   	591     
+Be My Lover                     	Alice Cooper        	LIVE AT MONTREUX                                  	1971	shock rock          	119   	197     
+Love Lights                     	The Sonics          	Fire and Ice II - The 'Lost' Tapes                	1967	rock 'n roll        	163   	171     
+Rolo Le Baroudeur               	Julien Clerc        	Niagara                                           	1971	chanson             	193   	207     
+Get It While You Can            	Janis Joplin        	Cheap Thrills/Kozmic Blues/Pearl                  	1971	blues-rock          	74    	205     
+Letter To Heaven                	Dolly Parton        	Heaven                                            	1971	bluegrass           	114   	155     
+Time Is On My Side              	The Rolling Stones  	12 x 5                                            	1964	blues               	107   	172     
+Around And Around               	The Rolling Stones  	12 x 5                                            	1964	blues               	185   	183     
+Riot In Cell Block #9           	Commander Cody And His Lost Planet Airmen	Live From Deep In The Heart Of Texas              	1974	country rock        	170   	195     
+Minha Namorada                  	VinAcius de Moraes  	20 Grandes Sucessos De Vinicius De Moreas         	1965	brazilian pop music 	62    	243     
+Hide Away                       	Freddie King        	King Of The Blues                                 	1960	texas blues         	134   	286     
+Little Girl (LP Version)        	Donny Hathaway      	Donny Hathaway                                    	1971	jazz funk           	111   	283     
+Evil Hearted Ada                	Flamin' Groovies    	Teenage Head                                      	1971	power pop           	235   	199     
+Waitin' For The Wind            	Spooky Tooth        	The Best Of Spooky Tooth                          	1969	blues-rock          	96    	222     
+Little Bit of Inner Air         	Atomic Rooster      	Made In England                                   	1972	hard rock           	124   	159     
+Human Being                     	The New York Dolls  	Too Much Too Soon                                 	1974	glam rock           	154   	344     
+Tell Him                        	The Exciters        	Girls of the 60's                                 	1962	all-female          	89    	142     
+Darby's Castle                  	Kris Kristofferson  	Broken Freedom Song: Live From San Francisco      	1970	western swing       	74    	232     
+Why Can't You Be Mine           	Jackie Wilson       	Reet Petite                                       	1958	chicago soul        	180   	120     
+It Ain't No Use                 	Z.Z. Hill           	Second Chance                                     	1971	soul blues          	87    	189     
+See That Girl                   	Righteous Brothers  	Gold                                              	1965	blue-eyed soul      	72    	190     
+Immigrant Song (Album Version)  	Led Zeppelin        	Led Zeppelin III                                  	1970	blues-rock          	150   	145     
+Trumansburg Whistle             	Gershon Kingsley    	Music To Moog By Gershon Kingsley                 	1969	space age pop       	130   	180     
+Zapando Con La Gente            	Sui Generis         	Adios Sui Generis Vol.I                           	1975	cumbia              	129   	269     
+What'Cha Gonna Do About It      	Small Faces         	Small Faces                                       	1965	rock 'n roll        	159   	129     
+Search For Jenny                	Francis Lai         	Love Story                                        	1970	space age pop       	85    	184     
+Little Latin Lupe Lu            	Righteous Brothers  	The Collection                                    	1975	blue-eyed soul      	135   	130     
+Too Much Fun                    	Commander Cody And His Lost Planet Airmen	Live From Deep In The Heart Of Texas              	1974	country rock        	106   	205     
+What's He Doin' In My World     	Eddy Arnold         	Ultimate Eddy Arnold                              	1967	honky tonk          	102   	128     
+Waste A Little Time On Me       	The Michael Stanley Band	Stagepass                                         	1975	heartland rock      	103   	232     
+Same Old Song                   	Kris Kristofferson  	Original Album Classics                           	1974	western swing       	74    	194     
+Against My Will (LP Version)    	Brenda Lee          	Brenda Lee                                        	1960	ballad              	118   	205     
+The American Ruse (LP Version)  	The MC5             	Back In The USA                                   	1970	garage rock         	173   	149     
+Call On Me                      	Bad Company         	Straight Shooter                                  	1975	blues-rock          	116   	365     
+The Gold It's In The ... (1996 Digital Remaster)	Pink Floyd          	Obscured By Clouds                                	1972	art rock            	117   	188     
+Stand By Me                     	Atomic Rooster      	Made In England                                   	1972	hard rock           	104   	203     
+Come See                        	Major Lance         	The Very Best Of Major Lance                      	1963	neo soul            	119   	141     
+I'm Still In Love With You      	T-Bone Walker       	Mean Old World                                    	1967	texas blues         	81    	171     
+Bo Diddley                      	The Animals_ Sonny Boy Williamson	The Animals with Sonny Boy Williamson             	1973	blues-rock          	81    	463     
+No Pienses Asi                  	Eddie Palmieri      	Eddie Palmieri/Lala Rodrigues/Ismael Quintana - Gold 1973-1976	1973	salsa               	153   	266     
+Hummingbird                     	Leon Russell        	A Song For You                                    	1970	blues-rock          	86    	226     
+Remember (Walkin' In the Sand)  	The Shangri-Las     	100 Love Evergreen                                	1964	doo-wop             	65    	136     
+Lord Of The Thighs              	Aerosmith           	Classics Live                                     	1974	blues-rock          	108   	425     
+Music In Dreamland              	Be Bop Deluxe       	Air Age Anthology                                 	1975	art rock            	126   	285     
+When Summer's Through           	THE CHIFFONS        	Sweet Talkin' Girls: The Best Of The Chiffons     	1963	doo-wop             	113   	156     
+I'm Not Worth the Tears         	Dolly Parton        	The Dolly Parton Classics                         	1967	bluegrass           	95    	152     
+What Should Be Done             	Uriah Heep          	Look At Yourself                                  	1971	heavy metal         	143   	252     
+Reunion                         	Bobbie Gentry       	Ode To Bobbie Gentry... The Capitol Years         	1968	country blues       	99    	156     
+Donnez-nous des jardins         	Pierre Perret       	Pierrot chante pour les gamins_ les marmots...    	1975	chanson             	108   	238     
+Wives ( LP Version )            	Bill Cosby          	Revenge                                           	1967	comedy              	109   	157     
+If I Can't Have You             	Jackie Wilson       	Lonely Teardrops                                  	1958	chicago soul        	161   	101     
+Delilah                         	The Sensational Alex Harvey Band	Live / The Penthouse Tapes                        	1975	glam rock           	90    	316     
+A Nadie Le Interesa Si Quedas Atras (Total Que...)	Vox Dei             	Cuero Caliente                                    	1974	new wave            	154   	197     
+Near You                        	Floyd Cramer        	Piano Masterpieces                                	1964	instrumental pop    	83    	117     
+The Minuet Of The Robots        	Perrey And Kingsley 	The Out Sound From Way In!                        	1968	easy listening      	125   	137     
+It Ain't The Meat It's The Motion	Maria Muldaur       	The L Word: Season 3                              	1974	dance pop           	137   	180     
+A Poor Man's Roses              	Patsy Cline         	Music Trends - Country Busters                    	1961	country rock        	91    	168     
+Go Back                         	Crabby Appleton     	Rhino Hi-Five: Crabby Appleton                    	1970	power pop           	89    	186     
+You Never Cry Like A Lover (LP Version)	Eagles              	On The Border                                     	1974	country rock        	90    	240     
+Did You Ever Go Steady          	THE CHIFFONS        	The Chiffons Absolutetly The Best!                	1963	doo-wop             	122   	138     
+Courtyard                       	Bobbie Gentry       	The Best of Bobbie Gentry: The Capitol Years      	1968	country blues       	152   	177     
+The Loco-Motion                 	Little Eva          	The Loco-Motion                                   	1962	pop rock            	129   	145     
+Stay Down Here Where You Belong 	Tiny Tim            	God Bless Tiny Tim: The Complete Reprise Studio Masters... And More	1968	cabaret             	105   	177     
+Love Ain't A Play Thing         	Earl Hooker         	Two Bugs And A Roach                              	1968	chicago blues       	94    	298     
+Les Femmes Des Autres           	Jacques Dutronc     	L' Aventurier                                     	1969	chanson             	122   	192     
+My Fault (LP Version)           	Faces               	Ooh La La                                         	1973	blues-rock          	119   	187     
+Crimson And Clover              	Tommy James & The Shondells	The Boat That Rocked                              	1969	brill building pop  	167   	324     
+There Are More Questions Than Answers	Johnny Nash         	I Can See Clearly Now                             	1972	reggae              	163   	167     
+Antarctica Starts Here          	John Cale           	Paris s'eveille                                   	1973	experimental rock   	110   	199     
+Woman Shy                       	Jerry Reed          	Oh What A Woman                                   	1967	country rock        	121   	135     
+A Simple Desultory Philippic (Or How I Was Robert McNamara'd Into Submission)	Simon & Garfunkel   	The Collection                                    	1966	folk-pop            	181   	138     
+Concerto No.3 In D: Allegro     	Francis Lai         	Love Story                                        	1970	space age pop       	96    	155     
+It's My Party                   	Lesley Gore         	'60s Pop Number 1's                               	1963	brill building pop  	129   	140     
+It's My Party                   	Lesley Gore         	60's Triple set                                   	1963	brill building pop  	129   	136     
+It's Not What You Say           	Louie Ramirez       	Ali Baba                                          	1968	salsa               	125   	174     
+Boogie Man                      	Freddie King        	Woman Across The River (World)                    	1973	texas blues         	135   	226     
+Don't Waste My Time             	John Mayall         	Empty Rooms                                       	1970	blues-rock          	209   	193     
+Could This Be Love              	Leroy Hutson        	The Man!                                          	1974	jazz funk           	117   	188     
+Aguas Claras De Olimpos         	Pescado Rabioso     	Obras Cumbres Pescado Rabioso/ Invisible          	1973	grindcore           	80    	526     
+Guaguanco Raro                  	Richie Ray & Bobby Cruz	A life time of Hits.. (Live At Centro De Bellas Artes_ San Juan_ Puerto Rico.)	1970	salsa               	105   	418     
+Lovin' You                      	Minnie Riperton     	Love To Love                                      	1974	soul jazz           	122   	224     
+Don't Worry Baby (1999 Digital Remaster)	Bryan Ferry         	These Foolish Things                              	1973	glam rock           	116   	253     
+It's So Fine                    	Jackie Wilson       	Lonely Teardrops                                  	1958	chicago soul        	136   	128     
+Quand on est amoureux           	Les Hou-Lops        	XL60 Remix-Jeunesse 1                             	1964	freakbeat           	95    	181     
+M 14                            	Derek Bailey        	Improvisation                                     	1975	free improvisation  	61    	237     
+Transes-Dimanche                	Jacques Dutronc     	Integrale Les Cactus                              	1968	chanson             	137   	128     
+Games That Lovers Play          	James Last          	Welthits In Gold                                  	1967	orchestra           	167   	260     
+Send Me The Pillow You Dream On 	Hank Locklin        	Super Box Of Country - 35 Country Classics From the 50's_ 60's_ 70's And 80's	1960	honky tonk          	122   	143     
+Mornin' Glory                   	Glen Campbell And Bobbie Gentry	The Best of Bobbie Gentry: The Capitol Years      	1968	country blues       	101   	183     
+Abbeville Fair                  	Seatrain            	Watch                                             	1973	jazz funk           	107   	294     
+Maiden Voyage (Rudy Van Gelder Edition) (2006 Digital Remaster)	Bobby Hutcherson    	Happenings                                        	1967	latin jazz          	86    	349     
+I Stayed Long Enough            	Tammy Wynette       	The World Of Tammy Wynette                        	1968	honky tonk          	111   	119     
+Will You Love Me Tomorrow       	The Shirelles       	Dreamboats & Petticoats 2                         	1960	doo-wop             	68    	159     
+Coffee Blues                    	Mississippi John Hurt	Blues Routes Mississippi John Hurt                	1966	delta blues         	111   	198     
+A Hard Road                     	John And The Bluesbreakers Mayall	PADLOCK ON THE BLUES                              	1967	blues-rock          	94    	304     
+All Your Love                   	John Mayall & The Bluesbreakers	Bluesbreakers With Eric Clapton - Deluxe Edition  	1966	blues-rock          	107   	214     
+Rocks Off                       	The Rolling Stones  	Exile On Main St                                  	1972	blues               	141   	272     
+Music Is The Healing Force Of The Universe	Albert Ayler        	Nuits De La Fondation Maeght 1970                 	1969	free jazz           	71    	632     
+Release Me                      	Don Gibson          	Sweet Dreams                                      	1960	country rock        	87    	184     
+Ice Cream Cakes                 	Jeff Beck Group     	Original Album Classics                           	1972	blues-rock          	98    	340     
+Strange Days ( LP Version )     	The Doors           	Strange Days                                      	1967	classic rock        	121   	186     
+Freight Train                   	Elizabeth Cotten    	Live!                                             	1958	ragtime             	99    	295     
+I Put a Spell on You            	Screamin' Jay Hawkins	I Put a Spell on You: The Best Of                 	1956	rock 'n roll        	130   	211     
+Still a Fool                    	Groundhogs          	U.S. Tour '72                                     	1968	blues-rock          	126   	1023    
+Why Do You Have to Go           	Dells               	Dreams Of Contentment                             	1957	chicago soul        	108   	159     
+Intro 2/ Kick Out The Jams (LP Version)	MC5                 	Kick Out The Jams                                 	1969	garage rock         	145   	172     
+Manha de Carnaval (Morning of the Carnaval) (Cantando As Musicas do Film Orfeo do Carnaval)	Joao Gilberto       	Chega de Saudade                                  	1959	brazilian jazz      	91    	153     
+Jingle Bells                    	Jim Reeves          	Christmas Songbook                                	1963	country gospel      	95    	108     
+Hound Dog                       	Big Mama Thornton with Kansas Bill and his Orchestra	A Lesson in Rock                                  	1953	texas blues         	148   	169     
+Yo Soy Abacua                   	Bobby Valentin      	Algo Nuevo                                        	1970	boogaloo            	126   	177     
+It's Alright                    	Graham Central Station	Ain't No 'Bout-A-Doubt It                         	1975	motown              	119   	229     
+(Prayer Is The Key To Heaven) Faith Unlocks The Door	Don Gibson          	I Can't Stop Loving You                           	1959	country rock        	81    	151     
+Simple Twist Of Fate            	Bob Dylan           	Desire/Blood On The Tracks/Street Legal           	1975	blues-rock          	136   	257     
+Junior Crehan's Favourite - Corney Is Coming	Planxty             	Planxty                                           	1973	folk rock           	202   	156     
+1969                            	Iggy And The Stooges	Telluric Chaos                                    	1969	experimental rock   	231   	220     
+Faithful and True (Collectors Version)	Z.Z. Hill           	The Brand New Z.Z. Hill                           	1971	soul blues          	73    	333     
+Candy Man                       	Hot Tuna            	Final Vinyl                                       	1971	blues-rock          	172   	239     
+I Wanna Be Where You Are        	Michael Jackson     	Hello World - The Motown Solo Collection          	1972	motown              	207   	182     
+Foolish Little Girl             	The Shirelles       	Karaoke: 60's Star Power - Singing to the Hits    	1963	doo-wop             	116   	132     
+Piece Of My Heart               	Janis Joplin        	Janis                                             	1972	blues-rock          	80    	266     
+The Battle Of New Orleans       	Johnny Horton       	100 Country Classics                              	1959	country rock        	179   	148     
+Miss X (LP Version)             	MC5                 	High Time                                         	1971	garage rock         	75    	307     
+Lawyer Clark Blues              	Sleepy John Estes   	Working Man Blues                                 	1965	country blues       	85    	190     
+Stand By Your Man               	Tammy Wynette       	Country 100                                       	1968	honky tonk          	105   	159     
+Do You Finally Need A Friend    	Terry Callier       	Occasional Rain                                   	1972	soul jazz           	110   	342     
+The Things That I Used To Do    	Guitar Slim         	And... R&B was born                               	1953	r&b                 	96    	183     
+(I'm So) Afraid Of Losing You Again	Charley Pride       	Super Hits                                        	1970	honky tonk          	98    	188     
+From A Jack To A King           	Ned Miller          	100 Country Classics                              	1963	country rock        	99    	128     
+Cuando Ya Me Empiece A Quedar Solo	Sui Generis         	Adios Sui Generis Vol III                         	1973	cumbia              	107   	335     
+Rescue Me                       	Fontella Bass       	Brothers In Blues & Sisters In Soul               	1965	northern soul       	124   	165     
+Three Hearts In A Tangle        	Roy Drusky          	Second Hand Rose                                  	1961	country rock        	92    	167     
+You Tell Me                     	Johnny Cash         	The Original Johnny Cash Volume 1                 	1959	honky tonk          	196   	80      
+If A Woman Answers              	Leroy Van Dyke      	Walk On By                                        	1962	country rock        	163   	124     
+Each Time (I Love You More)     	Jackie Wilson       	Lonely Teardrops                                  	1959	chicago soul        	106   	141     
+Herb Philbrick - Counter Spy ( LP Version )	Bob Newhart         	Behind The Button-Down Mind Of Bob Newhart        	1961	comedy              	133   	72      
+Caught In A Dream (Album Version)	Alice Cooper        	Love It To Death                                  	1971	shock rock          	137   	189     
+Fire                            	Jimi Hendrix        	Valleys Of Neptune                                	1969	blues-rock          	167   	192     
+Still I'm Sad                   	Rainbow             	On Stage                                          	1975	heavy metal         	162   	663     
+Foggy Mountain Top              	Skeeter Davis       	The End Of The World                              	1963	country rock        	148   	160     
+Los Conguitos                   	Mongo Santamaria    	Afro Roots                                        	1959	latin jazz          	120   	130     
+I've Got You Under My Skin      	Louis Prima And Keely Smith	Jump_ Jive an' Wail: The Essential Louis Prima    	1960	space age pop       	108   	159     
+The Rock                        	Atomic Rooster      	Heavy Soul                                        	1971	hard rock           	143   	269     
+Just A Little Bit Of You        	Michael Jackson     	Soulsation! The 25th Anniversary Collection       	1975	motown              	110   	192     
+The Song From Moulin Rouge      	Percy Faith And His Orchestra	The Fabulous Fifties Vol 6                        	1953	orchestra           	55    	220     
+TA3cale Las Palmas              	Peret               	La Salsa De La Rumba                              	1973	rumba               	86    	179     
+Human Being                     	The New York Dolls  	Too Much Too Soon                                 	1974	glam rock           	154   	344     
+This Is My Country              	The Impressions     	This Is My Country                                	1968	chicago soul        	103   	168     
+One Fine Day                    	THE CHIFFONS        	Original Hits - Rock 'N' Roll                     	1963	doo-wop             	88    	129     
+Soul Deep                       	The Box Tops        	Dimensions                                        	1969	blue-eyed soul      	121   	148     
+Hesitation Blues                	Hot Tuna            	Platinum & Gold Collection                        	1970	blues-rock          	134   	304     
+Please Love Me                  	B.B. King           	The Very Best Of The Early Years                  	1956	blues-rock          	103   	170     
+Jody                            	Jeff Beck Group     	Original Album Classics                           	1971	blues-rock          	159   	367     
+Out in the Streets              	The Shangri-Las     	Best of The Shangri-Las                           	1965	doo-wop             	105   	161     
+Molly Darling                   	Eddy Arnold         	Cattle Call                                       	1956	honky tonk          	120   	183     
+Les Femmes Des Autres           	Jacques Dutronc     	Integrale Les Cactus                              	1969	chanson             	122   	189     
+Ella Weez                       	Leroy Hutson        	The Man!                                          	1974	jazz funk           	122   	181     
+Crying Time                     	Commander Cody And His Lost Planet Airmen	Live From Deep In The Heart Of Texas              	1974	country rock        	104   	188     
+Please Love Me                  	B.B.King            	Take A Swing With Me                              	1956	blues-rock          	105   	167     
+Fat Albert's Car                	Bill Cosby          	20th Century Masters: The Millennium Collection: Best Of Bill Cosby	1973	comedy              	70    	498     
+I'm in Korea                    	J. B. Lenoir        	If You Love Me                                    	1954	chicago blues       	98    	190     
+Fortune Teller                  	The Rolling Stones  	Got Live if you want it!                          	1963	blues               	173   	116     
+I Can Dig It                    	The Box Tops        	Nonstop                                           	1968	blue-eyed soul      	93    	142     
+China                           	Tito Puente         	Mambo Diablo                                      	1972	salsa               	88    	295     
+Close Your Eyes                 	Atomic Rooster      	Made In England                                   	1972	hard rock           	111   	158     
+Ain't She Sweet                 	The Beatles / Tony Sheridan	Total 60s                                         	1964	merseybeat          	159   	130     
+Need To Belong To Someone       	The Impressions     	Times Have Changed                                	1972	chicago soul        	90    	236     
+Dedicated To The One I Love     	The Shirelles       	Where Or When                                     	1960	doo-wop             	71    	127     
+From a Jack To a King           	Ned Miller          	Sweet Sounds of Country Vol. 1                    	1963	country rock        	99    	131     
+Pretty Woman (LP Version)       	The Paul Butterfield Blues Band	Sometimes I Just Feel Like Smilin'                	1971	blues-rock          	77    	228     
+Who Cares                       	Delroy Wilson       	40 Greatest Hits                                  	1969	rock steady         	142   	191     
+Death Don't Have No Mercy       	Hot Tuna            	Hot Tuna: Live                                    	1970	blues-rock          	116   	375     
+Nada De Ti                      	Eddie Palmieri      	Eddie Palmieri/Lala Rodrigues/Ismael Quintana - Gold 1973-1976	1973	latin jazz          	127   	392     
+Big Boss Man                    	John Hammond        	The Best Of                                       	1965	blues               	95    	162     
+Fall in Philadelphia            	Hall & Oates        	AM Radio Gold: Hall & Oates (Remastered)          	1972	pop rock            	153   	170     
+Touch You                       	Sandy Posey         	Born A Woman                                      	1966	ballad              	149   	165     
+Five Long Years                 	Freddie King        	Getting Ready... (World)                          	1971	texas blues         	148   	263     
+Please Send Me Someone To Love  	Percy Mayfield      	The Birth of R&B                                  	1950	jump blues          	93    	173     
+Laquelle Des Deux Est La Plus Snob	Jacques Dutronc     	Integrale Les Cactus                              	1969	chanson             	126   	152     
+Raha ratkaisee                  	Irwin Goodman       	Lauluja elokuvasta Rentun Ruusu                   	1966	german pop          	111   	119     
+People Make The World           	The Box Tops        	The Letter/Neon Rainbow                           	1967	blue-eyed soul      	110   	148     
+Hey Joe                         	Roy Buchanan        	20th Century Masters: The Millennium Collection: Best Of Roy Buchanan	1974	blues-rock          	119   	329     
+Love Me                         	Jeanne Pruett       	Satin Sheets                                      	1973	classic country     	113   	193     
+Doodlin'                        	Kai Winding         	The Incredible Kai Winding Trombones              	1961	hard bop            	112   	212     
+Ace Insurance Man               	Bobbie Gentry       	Local Gentry                                      	1968	country blues       	170   	214     
+Monday Morning Blues            	Mississippi John Hurt	The Immortal                                      	1967	delta blues         	174   	238     
+The Devil Made Me Do Dat (LP Version)	Young-Holt Unlimited	Mellow Dreamin'                                   	1970	soul jazz           	166   	176     
+Old Friends                     	Simon & Garfunkel   	The Collection                                    	1968	folk-pop            	149   	130     
+Song Sung Blue                  	Neil Diamond        	Hot August Nights II                              	1972	soft rock           	127   	172     
+Just A Little Lovin' (Will Go A Long Way)	Eddy Arnold         	Number Ones                                       	1967	honky tonk          	157   	166     
+Dancer (2007 Digital Remaster)  	Babe Ruth           	Babe Ruth                                         	1975	neo-progressive     	111   	365     
+Slip Kid                        	The Who             	The Who By Numbers                                	1975	british invasion    	151   	271     
+Song Sung Blue                  	Neil Diamond        	Play Me: The Complete Uni Studio Recordings...Plus!	1972	soft rock           	164   	194     
+A Boy Named Sue                 	Johnny Cash         	The Best Of The Johnny Cash TV Show               	1969	honky tonk          	115   	216     
+Future/Now (LP Version)         	MC5                 	High Time                                         	1971	garage rock         	171   	381     
+Willie And The Pig              	The Grease Band     	Grease Band & Amazing Grease                      	1971	swamp rock          	174   	254     
+Your One And Only (LP Version)  	Brenda Lee          	Brenda Lee                                        	1960	ballad              	89    	188     
+Mother-In-Law Blues             	Little Jr. Parker   	Blues Consolidated                                	1958	soul blues          	101   	154     
+Completeness                    	Minnie Riperton     	Les Fleurs & Other Favorites (Digitally Remastered)	1970	soul jazz           	109   	212     
+I Found You                     	The Impressions     	The Impressions                                   	1963	chicago soul        	121   	207     
+On The Boards                   	Taste               	On The Boards                                     	1970	blues-rock          	161   	362     
+Let's Seize The Time            	Jimmy Cliff         	The Universal Masters Collection                  	1973	reggae              	122   	301     
+Juguete                         	Cheo Feliciano      	Latin Nights                                      	1972	salsa               	165   	269     
+Stay With Me                    	Faces               	The Best Of Faces: Good Boys When They're Asleep  	1971	blues-rock          	182   	279     
+Heartbreaker                    	Free                	Chronicles                                        	1972	lovers rock         	165   	229     
+Crazy Mixed Up World            	Faye Adams          	Shake A Hand                                      	1961	jump blues          	95    	156     
+My Greatest Desire              	Faye Adams          	Shake A Hand                                      	1961	jump blues          	110   	144     
+Judge Boushay Blues             	Furry Lewis         	Furry Lewis                                       	1972	country blues       	104   	221     
+Bubulina                        	Sui Generis         	Adios Sui Generis Vol III                         	1975	cumbia              	109   	319     
+Profecias                       	Vox Dei             	La Biblia                                         	1971	new wave            	66    	456     
+Main Title                      	Jerry Goldsmith     	The Sand Pebbles                                  	1966	soundtrack          	138   	169     
+On The Road Again               	The Sonics          	Maintaining My Cool                               	1967	rock 'n roll        	154   	108     
+Manuel's Mambo                  	Cal Tjader          	Latin Kick                                        	1956	latin jazz          	176   	197     
+Maybe                           	Janis Joplin        	Janis                                             	1969	blues-rock          	151   	246     
+Follow Me Up To Carlow          	Planxty             	Planxty                                           	1973	folk rock           	71    	139     
+Ain't No Sunshine               	Michael Jackson     	Love Songs                                        	1972	motown              	152   	251     
+Tuesday Afternoon               	The Moody Blues     	Caught Live + 5                                   	1968	british invasion    	115   	291     
+Child Of My Kingdom             	Arthur Brown        	The Crazy World Of Arthur Brown                   	1968	blues-rock          	114   	422     
+Baby's On Fire                  	Eno                 	Island Records Post Punk Box Set - Out Come The Freaks	1973	electronic          	121   	316     
+Am I That Easy To Forget        	Carl Belew          	Country Heartbreakers                             	1959	rockabilly          	117   	140     
+Toby                            	The Chi Lites       	Nothing Lasts For Ever                            	1974	disco               	149   	170     
+Tema Da Desilusao (Garota De Ipanema)	Orquestra           	"Trilha Sonora Do Filme ""Garota De Ipanema"      	1967	orchestra           	104   	87      
+Mangos                          	Kai Winding         	The Incredible Kai Winding Trombones              	1961	hard bop            	112   	223     
+Down Home                       	Nick Ingman         	Bite Harder: The Music De Wolfe Studio Sampler_ Vol. 2	1973	jazz funk           	97    	179     
+My Mind's Eye                   	Small Faces         	From The Beginning                                	1966	rock 'n roll        	116   	121     
+Evening Prayer                  	Don Gibson          	I Can't Stop Loving You                           	1959	country rock        	95    	148     
+It's Too Late                   	Small Faces         	Ultimate Collection                               	1966	rock 'n roll        	125   	157     
+Lost In The Funhouse Again      	Michael Stanley Band	You Break It...You Bought It!                     	1975	heartland rock      	140   	220     
+We're Almost There              	Michael Jackson     	The Real Thing: The Jackson 5                     	1975	motown              	187   	222     
+Baby's First Christmas          	Connie Francis      	Essential Christmas                               	1959	brill building pop  	137   	147     
+Two Four One                    	Dave And Ansel Collins	Double Barrel                                     	1971	rock steady         	117   	151     
+Bull Dog                        	The Shangri-Las     	The Very Best Of The Shangri-Las                  	1964	doo-wop             	93    	157     
+Where Have All The Clowns Gone  	Michael Stanley Band	You Break It...You Bought It!                     	1975	heartland rock      	167   	257     
+Try And Stop Me                 	The Creation        	Our Music Is Red  - With Purple Flashes           	1967	freakbeat           	134   	147     
+Fell In Love Today              	Lee Michaels        	Recital                                           	1968	blue-eyed soul      	101   	118     
+Lonesome To The Bone            	Johnny Cash         	Wanted Man: The Johnny Cash Collection            	1974	honky tonk          	170   	162     
+Are You There (With Another Girl)	Burt Bacharach      	Reach Out                                         	1967	brill building pop  	115   	175     
+Gone Dead On You Blues          	Blind Lemon Jefferson	Southern Blues Volume 2                           	1972	country blues       	132   	165     
+Shenandoah                      	The Statler Brothers	Flowers On The Wall:  The Essential Statler Brothers 1964-1969	1967	country gospel      	104   	201     
+The Think Drink Theme           	The Harvey Averne Dozen	Viva Soul                                         	1967	boogaloo            	92    	166     
+Morning Glow                    	Michael Jackson     	Gold                                              	1973	motown              	100   	217     
+I Like The Way                  	Tommy James And The Shondells	Anthology                                         	1967	brill building pop  	100   	161     
+Same Old Song And Dance         	Aerosmith           	A Little South Of Sanity                          	1974	blues-rock          	133   	357     
+Rock Steady                     	Bad Company         	Hard Rock Live                                    	1974	blues-rock          	97    	249     
+Rock Steady                     	Bad Company         	In Concert: Merchants Of Cool                     	1974	blues-rock          	102   	229     
+Spooks In Space                 	Perrey And Kingsley 	Vanguard Visionaries                              	1966	easy listening      	102   	122     
+Between The Worlds              	Be Bop Deluxe       	Futurama                                          	1975	art rock            	142   	197     
+I Am The Walrus                 	Spooky Tooth / Mike Harrison	That Was Only Yesterday - An Introduction To      	1970	blues-rock          	134   	384     
+I'll Never Find Another You     	Sonny James         	Capitol Collectors Series                         	1967	country blues       	144   	146     
+Spoken Word / Ogdens' Nut Gone Flake / Spoken Word	Small Faces         	Ogdens' Nut Gone Flake                            	1968	rock 'n roll        	77    	248     
+Paint It Black                  	Chris Farlowe       	Out Of Time                                       	1966	blue-eyed soul      	146   	177     
+Time / Confusion                	Arthur Brown        	The Crazy World Of Arthur Brown                   	1968	blues-rock          	71    	297     
+Patterns                        	Simon & Garfunkel   	Parsley_ Sage_ Rosemary And Thyme                 	1966	folk-pop            	107   	182     
+California Dreamin' (LP Version)	Baby Huey & The Baby Sitters	The Baby Huey Story: The Living Legend            	1971	funk                	132   	288     
+Key To The Highway              	Freddie King        	The Four Kings Of Blues Guitar                    	1971	texas blues         	159   	332     
+The Coldest Days Of My Life     	The Chi-Lites       	The Chi-Lites Live In Concert                     	1972	disco               	139   	274     
+Matilda Mother (Stereo) (2007 Remaster)	Pink Floyd          	The Piper At The Gates Of Dawn                    	1967	art rock            	54    	187     
+Sophisticated Lady              	Toots Thielemans    	Only Trust Your Heart                             	1955	latin jazz          	68    	302     
+Sally Can't Dance               	Lou Reed            	Live - In Concert                                 	1974	glam rock           	154   	211     
+If You Should Walk Away         	Chris Clark         	The Motown Anthology                              	1967	motown              	160   	192     
+Carolan's Concerto              	The Chieftains      	Music Of The Celtic Harp                          	1971	irish folk          	175   	185     
+A Man Can Only Stand Just So Much Pain (Bonus Track)	Tony Joe White      	Tony Joe                                          	1970	country rock        	122   	152     
+I'm Wanderin'                   	Jackie Wilson       	The Jackie Wilson Genesis                         	1958	chicago soul        	108   	160     
+Yesterdays                      	Vince Guaraldi Trio 	Jazz Impressions                                  	1964	latin jazz          	92    	242     
+Vietnamese Baby                 	The New York Dolls  	Morrissey Presents The Return Of The New York Dolls - Live From Royal Festival Hall 2004	1973	glam rock           	84    	234     
+Lady Marmalade                  	Mongo Santamaria    	Afro-Indio                                        	1975	latin jazz          	118   	194     
+Cajun Baby (LP Version)         	Commander Cody And His Lost Planet Airmen	Tales From The Ozone                              	1975	country rock        	166   	161     
+Think                           	The Rolling Stones  	Aftermath (UK Version)                            	1966	blues               	132   	189     
+Twist and Shout                 	The Shangri-Las     	Best of The Shangri-Las                           	1964	doo-wop             	130   	164     
+Adios_ Mi Corazon               	Herb Alpert And The Tijuana Brass	South Of The Border                               	1964	smooth jazz         	97    	163     
+Itchycoo Park                   	Small Faces         	Ultimate Collection                               	1967	rock 'n roll        	123   	172     
+﻿I Heard Her Call My Name     	The Velvet Underground	The Very Best Of The Velvet Underground           	1968	experimental rock   	144   	276     
+
+Enter 1 to search on year, 2 to search on title, 3 to search on artist, 4 to search on genre, and 0 to stop: 2
+
+You chose to search by title. Please enter the name of the song you would like to search for: The
+You are searching for songs titled The.
+
+Title                           	Artist              	Album                                             	Year	Tags                	Tempo 	Duration
+-----                           	------              	-----                                             	----	----                	----- 	--------
+The World'll Be OK              	Teenage Fanclub     	Four Thousand_ Seven Hundred and Seventy seconds; A Shortcut to Teenage Fanclub	2003	power pop           	120   	266     
+Breaking Down The Walls Of Heartache	Dexys Midnight Runners	The Projected Passion Revue                       	1991	folk rock           	155   	245     
+Cunla/The Friar's Breeches      	The Chieftains;Colin James	Another Country                                   	1992	irish folk          	114   	218     
+The Second One                  	Remy Shand          	The Way I Feel                                    	2002	neo soul            	177   	250     
+The Waiting                     	Zombina & The Skeletones	Death Valley High                                 	2006	psychobilly         	94    	145     
+The Radio Saved My Life Tonight 	Bon Jovi            	Have A Nice Day                                   	2004	rock                	142   	314     
+Stir The Gift                   	Deitrick Haddon     	Crossroads                                        	2004	roots reggae        	139   	199     
+Nothing's The Same              	Gary Moore          	Still Got The Blues/After Hours/Blues Alive       	1992	blues-rock          	86    	304     
+Rock The House (Radio Edit)     	Gorillaz            	G-Sides                                           	2001	hip hop             	171   	183     
+The Beginning                   	Salt The Wound      	Carnal Repercussions                              	2008	death core          	120   	96      
+(The Best Part Of) Breakin' Up  	The Ronettes        	Phil Spector's Wall Of Sound Retrospective Phillies Sound 1961-1996	1964	brill building pop  	106   	182     
+Sailing To The Edge Of The Earth	The Abominable Iron Sloth	The Abominable Iron Sloth                         	2006	math rock           	66    	130     
+The Money Will Roll Right In    	Mudhoney            	Live At El Sol                                    	1991	grunge              	81    	166     
+On The Other Hand (Album Version)	Randy Travis        	Storms Of Life                                    	1986	country gospel      	95    	186     
+Ring The Alarm                  	Beyonce             	Ring The Alarm (Urban Mixes)                      	2006	hip hop             	113   	212     
+Don't Stop The Music            	Rihanna             	Just Dance                                        	2007	dance pop           	128   	283     
+Phantoms In The Mirror          	W.A.S.P.            	The Crimson Idol                                  	1992	heavy metal         	116   	276     
+The Southern Soldier Boy        	Kathy Mattea        	Songs Of The Civil War                            	1991	bluegrass           	96    	156     
+In The Hills                    	Jim Chappell        	The EarthSea Series Volume I                      	1994	chamber jazz        	126   	227     
+Stranded In The Jungle          	The New York Dolls  	20th Century Masters: The Millennium Collection: Best Of The New York Dolls	1974	glam rock           	88    	245     
+From Now Until Then             	Marshall Crenshaw   	What's in the Bag?                                	2003	power pop           	121   	244     
+The Champ                       	Robben Ford         	Tiger Walk                                        	1997	blues-rock          	114   	312     
+The Bottom Line                 	Rick Astley         	Free                                              	1991	dance pop           	174   	317     
+Hit The Lights                  	Metallica           	Some Kind Of Monster                              	1982	speed metal         	167   	252     
+The Day After (featuring Syleena Johnson) (Explicit Chopped & Screwed Version)	Twista              	The Day After                                     	2005	gangster rap        	90    	200     
+The First Cut Is The Deepest    	Little Angels       	Little Of The Past                                	1999	heavy metal         	85    	229     
+Room At The Bottom              	Vince Guaraldi      	Jazz Impressions                                  	1964	latin jazz          	74    	270     
+Quiet Nights Of Quiet Stars [Corcovado] [The Frank Sinatra Collection]	Frank Sinatra       	Francis Albert Sinatra & Antonio Carlos Jobim     	1967	bossa nova          	107   	166     
+Chase The Light                 	Dope Stars Inc.     	Make A Star                                       	2006	nu metal            	154   	233     
+You Know What They Do To Guys Like Us In Prison (Album Version)	My Chemical Romance 	Three Cheers For Sweet Revenge                    	2004	emo                 	93    	173     
+At The Atlantis                 	Bad Brains          	Black Dots                                        	1996	hardcore punk       	135   	118     
+The Hanged Man                  	Moonspell           	Sin / Pecado                                      	1998	sympho black metal  	140   	386     
+The Road Goes On Forever        	The Highwaymen      	The Road Goes On Forever (10th Anniversary Edition)	1995	folk-pop            	111   	282     
+The Cookie Bakers of the Night  	Laurie Berkner      	Buzz Buzz                                         	2001	death core          	144   	233     
+Caught In The Rain              	Martin Sexton       	Black Sheep                                       	1996	blue-eyed soul      	109   	277     
+In The Midnight Hour            	Cross Country       	Cross Country                                     	2009	progressive house   	81    	193     
+The Phantom Of The Opera/Wishing You Were Somehow Here Again	Montserrat Caballe  	Hijo De La Luna                                   	1994	symphonic rock      	71    	198     
+Let Me Show You The Way (Out)   	Toni Braxton        	More Than A Woman                                 	2002	dance pop           	91    	258     
+Guardians Of The Forest         	Wolfchant           	A Pagan Storm                                     	2007	viking metal        	210   	208     
+The Harbour                     	Dario Marianelli    	Goodbye Bafana                                    	2007	symphony            	126   	227     
+"Beneath The Valley Of The Underdog (Album Version + Hidden Track ""Talkin' Randy Tate's..."")"	Mudhoney            	Tomorrow Hit Today                                	1998	grunge              	131   	519     
+Master Of The Universe          	Sick Puppies        	Tri-polar (Edited)                                	2009	post-grunge         	209   	212     
+It's Four In The Morning        	Faron Young         	30 Of His Best                                    	1986	honky tonk          	141   	159     
+The  First Of The Year          	Rubyhorse           	Rise                                              	2002	freestyle           	125   	228     
+The Last Word (Amended Version) 	Rah Digga (Featuring Outsidaz)	Dirty Harriet                                     	2000	hip hop             	201   	256     
+Walk On The Wild Side           	Jesse Malin         	On Your Sleeve                                    	2008	urban folk          	88    	238     
+The Thrill Is Gone              	Jude Taylor & His Burning Flames	Best of Zydeco                                    	1994	zydeco              	102   	260     
+Everyday I Have The Blues       	Lightnin' Hopkins   	Jake Head Boogie                                  	1999	texas blues         	94    	70      
+The Sun Shine Down My Way       	Doug MacLeod        	DUBB                                              	2004	blues               	85    	337     
+(Bloody Paw On The) Kill Floor  	Busdriver           	RoadKillOvercoat                                  	2007	alternative hip hop 	155   	192     
+The Hood Comes First (LP Version)	Naughty By Nature   	19 Naughty III                                    	1993	gangster rap        	199   	216     
+Far Beyond The Endless          	Moist               	Far Beyond The Endless                            	2010	post-grunge         	131   	360     
+The End Is Near (LP Version)    	Leaders Of The New School	T.I.M.E.                                          	1993	hip hop             	97    	263     
+The Way Love Is                 	Captain Hollywood Project	Animals or Human                                  	1995	dance pop           	150   	338     
+The Traffic Jam                 	Stephen Marley / Damian Marley	Mind Control                                      	2006	roots reggae        	165   	247     
+And The Beat Goes Om            	Slackbaba           	And The Beat Goes Om                              	2006	chill-out           	68    	488     
+Ain't Got Nothin' But The Blues (Album Version)	Robben Ford         	Talk To Your Daughter                             	1988	blues-rock          	91    	278     
+The Beat Of My Heart            	Eliane Elias        	Everything I Love                                 	2000	brazilian jazz      	83    	138     
+Early In The Morning            	B.B. King           	Hurricane Relief: Come Together Now               	2002	blues-rock          	151   	237     
+Circle Round The Moon           	Charley Patton      	Complete Recordings_ CD C                         	1990	delta blues         	130   	154     
+Ask The Angels                  	The Distillers      	The Distillers                                    	2000	grunge              	140   	190     
+Theme III                       	Silent Stream Of Godless Elegy	Themes                                            	2000	doom metal          	162   	50      
+The Book of Disquiet            	Hey Colossus        	Project: Death                                    	2007	stoner metal        	84    	420     
+Don't Upset The Rhythm (Go Baby Go)	Noisettes           	Clubland 15                                       	2009	soundtrack          	145   	218     
+The One Piece Puzzle            	SKYCLAD             	Another Fine Mess                                 	1994	folk rock           	167   	361     
+Fix The Cracks                  	Humanzi             	Fix The Cracks                                    	2006	dance-punk          	158   	274     
+The Distance                    	Bon Jovi            	Bounce - Special Edition                          	2002	rock                	89    	345     
+From Ivory Towers Above The Control Grid	Kalibas             	Enthusiastic Corruption Of The Common Good        	2003	grindcore           	93    	164     
+Waitin' For The Wind            	Spooky Tooth        	The Best Of Spooky Tooth                          	1969	blues-rock          	96    	222     
+Dancing The Night Away          	The Motors          	Airport - The Motors Greatest Hits                	1977	power pop           	149   	393     
+Out Of The Blue                 	Tommy James And The Shondells	Anthology                                         	1989	brill building pop  	133   	146     
+The Coloness Of The Chain       	Tony Joe White      	The Path Of A Decent Groove                       	1993	country rock        	139   	329     
+The Matter With You (Part I_ Ii_ Iii)	Avril               	Now It's Spring                                   	2000	trip hop            	86    	651     
+Wet The Club                    	Onyx                	Onyx/ Bacdafucup II                               	2002	hip hop             	164   	255     
+The Modern Rome Burning         	Anti-Flag           	The Bright Lights Of America                      	2008	oi                  	178   	299     
+Rock On The Radio               	Firehouse           	Firehouse                                         	1990	glam metal          	169   	285     
+The Man with the Dogs           	Dead Kennedys       	Give Me Convenience or Give Me Death              	1979	rock                	223   	182     
+The Lull Before The Storm       	Ron Goodwin         	Battle Of Britain                                 	1999	easy listening      	71    	99      
+The Possibilities of Loving You 	Francis Dunnery     	Welcome To The Wild Country                       	1991	singer-songwriter   	101   	216     
+The Burden (Album Version)      	Dropkick Murphys    	The Warrior's Code                                	2005	celtic punk         	140   	175     
+Got To Tell The People          	Cornell Campbell    	Tell The People                                   	1997	roots reggae        	141   	184     
+The Only One I Trust            	City High           	City High                                         	2001	hip hop             	92    	256     
+The Lost Name of God            	Amorphis            	Karelian Isthmus                                  	1992	progressive metal   	122   	332     
+Never Gonna Be The Same         	Danny Wilson        	Bebop Moptop                                      	1989	british pop         	91    	167     
+The Other Boleyn Girl - Opening Titles	Paul Cantelon       	The Other Boleyn Girl                             	2008	folk rock           	130   	146     
+The Reach                       	White Willow        	Sacrament                                         	2000	folk rock           	101   	659     
+As Diehard As They Come (Album Version)	Hatebreed           	Supremacy                                         	2006	hardcore punk       	85    	136     
+The Rock                        	Abijah              	Abijah                                            	2003	roots reggae        	119   	283     
+4 In The Morning                	Gwen Stefani        	4 In The Morning                                  	2006	rock                	124   	294     
+The Ram And The Scorpio         	Alphonse Mouzon     	In Search Of A Dream                              	1977	jazz funk           	96    	355     
+The Painter                     	Rance Allen Group   	A Soulful Experience                              	2006	jazz funk           	100   	199     
+Stop The World                  	RIDDLIN' KIDS       	Stop The World                                    	2004	power pop           	144   	195     
+The Witching Hour               	John Mayall         	STORIES                                           	2002	blues-rock          	172   	262     
+Down In The Jungle              	Monster Magnet      	God Says No                                       	2000	stoner metal        	89    	289     
+The Poet And The Pendulum       	Nightwish           	Dark Passion Play                                 	2007	sympho black metal  	96    	834     
+The Wind (Tears For You)        	Cece Winans         	Everlasting Love                                  	1998	ccm                 	124   	288     
+Width Of The World              	Tin Hat Trio        	Helium                                            	2000	chamber jazz        	144   	407     
+Here The Sun Never Shines       	The Funeral Pyre    	The Nature of Betrayal                            	2006	blackened death metal	227   	271     
+Break The Ice                   	Britney Spears      	Break The Ice: Dance Remixes                      	2007	dance pop           	130   	530     
+Walking The Back Streets And Crying	Little Milton       	Grits Ain't Groceries                             	2007	electric blues      	97    	438     
+Below The Stars                 	The Field Mice      	Coastal                                           	1990	twee pop            	70    	335     
+The Way I Loved You             	Taylor Swift        	Fearless                                          	2008	country             	160   	245     
+The Way I Am                    	Eminem              	Without Me                                        	2000	hip hop             	174   	292     
+The Forgotten Lands             	David Arkenstone    	Return Of The Guardians                           	1996	celtic              	141   	314     
+The Golden Rocket               	Johnny Horton       	Honky Tonk Man:  The Essential Johnny Horton 1956-1960	1996	country rock        	226   	123     
+Party In The Sky                	Inspiral Carpets    	Devil Hopping                                     	1994	indie rock          	187   	232     
+That's The Way It Is            	Sun Yan-Zi          	Start                                             	2002	chinese music       	86    	215     
+Freezin' From The Inside Out    	John Sebastian      	Tar Beach                                         	2001	folk rock           	71    	284     
+The American Ruse (LP Version)  	The MC5             	Back In The USA                                   	1970	garage rock         	173   	149     
+These Words                     	Natasha Bedingfield 	These Words (I Love You_ I Love You)              	2004	teen pop            	97    	377     
+I Cried All The Way To The Altar	Patsy Cline         	Walkin' After Midnight - The Original Sessions Vol. I	1995	country rock        	91    	148     
+Song Of The Valley              	John Cale           	Artificial Intelligence                           	1985	experimental rock   	134   	307     
+The Long Goodbye                	Miranda Lee Richards	The Herethereafter                                	2001	chill-out           	116   	243     
+Carrie's Theme                  	John Frizzell       	Whiteout : Music from The Original Motion Picture 	2009	soundtrack          	91    	100     
+The Gold It's In The ... (1996 Digital Remaster)	Pink Floyd          	Obscured By Clouds                                	1972	art rock            	117   	188     
+The Mystery Epoch               	Loop Guru           	Loopus Interruptus (Forgotten Treasures & Lost Artifacts)	2001	downtempo           	109   	70      
+The Everclear Song              	Roger Creager       	Brewed In Texas                                   	1998	honky tonk          	115   	239     
+The President's Speech          	James Horner        	Deep Impact - Music from the Motion Picture       	1998	rock                	76    	269     
+Over The Hill                   	R.L. Burnside       	Mr. Wizard                                        	1997	delta blues         	95    	257     
+The Pig                         	Showbread           	Nervosa                                           	2008	post-hardcore       	110   	197     
+The Last Stand                  	Statues             	New People Make Us Nervous                        	2006	power pop           	182   	127     
+The Czar: Usurper/Escape/Martyr/Spiral (Album Version)	Mastodon            	Crack The Skye                                    	2009	alternative metal   	118   	654     
+Party In The Stomach (LP Version)	Jim Breuer          	Smoke 'N' Breu                                    	2002	progressive metal   	83    	478     
+The Bubble                      	Tha Liks featuring King T	X.O. Experience                                   	2001	los angeles         	89    	251     
+Strangers In The Night          	Glen Washington     	Romantic Reggae Vol. 3                            	2000	lovers rock         	153   	201     
+Since The Last Time             	ARRESTED DEVELOPMENT	Since the Last Time                               	2006	hip hop             	177   	218     
+Been There All The Time         	Dinosaur Jr.        	Been There All The Time                           	2007	indie rock          	253   	220     
+Take The Time                   	Bad Company         	Desolation Angels                                 	1979	blues-rock          	131   	253     
+On The Wing                     	Owl City            	Ocean Eyes                                        	2008	synthpop            	115   	301     
+Why Don't You Spend The Night   	Ronnie Milsap       	The Essential Ronnie Milsap                       	1980	country rock        	113   	251     
+Some Guys Have All The Luck     	Robert Palmer       	At The BBC                                        	1981	blue-eyed soul      	126   	184     
+The Way I Am                    	Eminem              	Curtain Call                                      	2000	hip hop             	174   	291     
+The Lord's Prayer               	Dario Marianelli    	The Soloist                                       	2009	symphony            	90    	192     
+Salamanders In The Sun          	Steve Vai           	Sound Theories Vol. I & II                        	1984	instrumental rock   	157   	305     
+Something For The Pain          	Robben Ford         	Blue Moon                                         	2002	blues-rock          	111   	298     
+Through The Wire                	Kanye West          	Through The Wire                                  	2003	hip hop             	166   	271     
+The Homecoming Song (Album Version)	Owsley              	Owsley                                            	1999	power pop           	83    	179     
+A Rush Of Blood To The Head (Live In Sydney)	Coldplay            	Live 2003                                         	2003	piano rock          	138   	410     
+Lord Of The Thighs              	Aerosmith           	Classics Live                                     	1974	blues-rock          	108   	425     
+Are You The One?                	The Presets         	Are You The One?                                  	2005	dance rock          	132   	281     
+The Painter                     	Rance Allen Group   	Stax Profiles - Rance Allen                       	2006	jazz funk           	100   	201     
+Got The Bull By The Horns       	Johnny Horton       	The Spectacular Johnny Horton                     	1996	country rock        	87    	131     
+Caught In The Crossfire         	April Wine          	Nature Of The Beast                               	1981	pop rock            	138   	214     
+The Anthem                      	Hatiras             	Hatiras - Electronic Luv                          	2002	tech house          	131   	298     
+The Court                       	Zbigniew Preisner   	3 Couleurs : Blanc                                	1994	classic rock        	35    	63      
+Ring The Alarm                  	Naughty By Nature   	Nineteen Naughty Nine Nature's Fury               	1999	gangster rap        	142   	236     
+Heal (The Separation) [H.E.L.P Breakbeat]	The Shamen          	Heal (The Separation)                             	1996	tech house          	110   	247     
+Lullaby For The Summer          	Jimi Hendrix        	Valleys Of Neptune                                	2010	blues-rock          	86    	228     
+Here Comes The Hotstepper       	Ini Kamoze          	100 R&B Classics - The Anthems                    	1995	dancehall           	100   	242     
+Swallow The Knife (Live) (Segue)	Story Of The Year   	Live In The Lou                                   	2005	screamo             	100   	75      
+The Song Remains The Same (2007 Remastered Album Version)	Led Zeppelin        	Mothership                                        	2007	blues-rock          	143   	330     
+The Name Is...                  	Fuel                	Monuments To Excess                               	1995	post-grunge         	190   	159     
+The Drop-Off                    	The Tragically Hip  	World Container                                   	2006	roots rock          	165   	219     
+The Luck You Got                	The High Strung     	Moxie Bravo                                       	2005	post-grunge         	139   	187     
+The Woman I Need (Honky Tonk Mind)	Johnny Horton       	Honky Tonk Man:  The Essential Johnny Horton 1956-1960	2000	country rock        	179   	132     
+The Minuet Of The Robots        	Perrey And Kingsley 	The Out Sound From Way In!                        	1968	easy listening      	125   	137     
+Pinned To The Ground (album version)	Buzzhorn            	Disconnected                                      	2002	post-grunge         	144   	239     
+It Ain't The Meat It's The Motion	Maria Muldaur       	The L Word: Season 3                              	1974	dance pop           	137   	180     
+Make The World Go Away          	Ray Price           	Karaoke: Country Super Stars - Singing to the Hits	1989	honky tonk          	126   	125     
+Firepower (The Tables Have to Turn) (Explicit) (Feat. Capleton)	Dilated Peoples Featuring Capleton	20/20                                             	2006	turnablism          	158   	311     
+The Arctic Ocean (Album Version)	Sinch               	Sinch                                             	2002	post-grunge         	131   	232     
+Jambalaya (On The Bayou)        	Johnny Copeland     	Flyin' High                                       	2000	texas blues         	87    	221     
+Broke Down On The Brazos (Album)	Gov't Mule          	By a Thread                                       	2009	jam band            	196   	378     
+They Say (Album)                	Jupiter Rising      	Electropop                                        	2007	pop rap             	119   	193     
+The Vitalized Shell             	Enthroned           	Pentagrammaton                                    	2010	black metal         	135   	240     
+The Loco-Motion                 	Little Eva          	The Loco-Motion                                   	1962	pop rock            	129   	145     
+Child Of The Night              	Damone              	Out Here All Night                                	2006	chill-out           	154   	217     
+Lullaby For The Dead In Our Life	Lexie Mountain Boys 	Sexy Fountain Noise                               	2006	free improvisation  	51    	239     
+Gone To The Movies              	Semisonic           	Feeling Strangely Fine                            	1998	post-grunge         	97    	232     
+The Mission                     	30 Seconds To Mars  	30 Seconds To Mars                                	2002	rock                	190   	245     
+Set The World On Fire           	Britt Nicole        	Set The World On Fire (Premiere Performance Plus Track)	2007	ccm                 	120   	220     
+There Are More Questions Than Answers	Johnny Nash         	I Can See Clearly Now                             	1972	reggae              	163   	167     
+The Sukkubus Lustrate           	Belphegor           	Bondage Goat Zombie                               	2008	black metal         	120   	178     
+The Mist                        	Kitaro              	Kitaro Osaka-Jo Hall Live in 1983                 	1983	chill-out           	104   	428     
+The Ball                        	Harry Gregson-Williams	Shrek 2                                           	2004	video game music    	93    	69      
+Naked In The Rain (Album Version)	Red Hot Chili Peppers	Blood Sugar Sex Magik                             	1991	rap rock            	116   	265     
+Call On The Father              	Beres Hammond       	Can't Stop A Man                                  	2003	lovers rock         	155   	229     
+From The Ritz To The Rubble     	Arctic Monkeys      	Whatever People Say I Am_ That's What I'm Not     	2004	garage rock         	184   	193     
+The Nightmare Begins            	ZombieSuckers       	Tales From The Undead                             	2010	horror punk         	42    	62      
+Still There For Me              	Keb' Mo'            	Suitcase                                          	2006	blues               	89    	190     
+The Carpal Tunnel Of Love       	Fall Out Boy        	Infinity On High                                  	2007	pop punk            	140   	203     
+Let The Drummer Have Some       	fIREHOSE            	Fromohio                                          	1989	alternative rock    	76    	61      
+The Cube (Live)                 	S.U.P               	To Live Alone                                     	2001	doom metal          	137   	384     
+Down On The Corner              	La Portuaria        	Rio                                               	2005	disco               	99    	155     
+The Joes Mobilize               	Alan Silvestri      	G.I. JOE                                          	2009	country rock        	154   	504     
+The Michael Vick Song           	Tim Wilson          	The Real Twang Thang                              	2005	filk                	122   	166     
+Arrows Of The Gods              	Elliot Goldenthal   	Titus - Original Motion Picture Soundtrack        	2000	instrumental rock   	177   	91      
+No. 6 The Coombe                	The Chieftains      	The Chieftains 7                                  	1977	irish folk          	105   	231     
+Citizen Of The Planet           	Simon & Garfunkel   	Old Friends Live On Stage                         	2004	folk-pop            	151   	194     
+Under The Weather               	KT Tunstall         	Eye To The Telescope                              	2004	folk-pop            	142   	216     
+The Ride (Album)                	Cinder              	House Full Of No Trust                            	2006	post-grunge         	157   	218     
+The Way It Is                   	Tesla               	Five Man Acoustical Jam                           	1989	hard rock           	161   	390     
+The Date (Remix By Ana Rago)    	Avril - Remix By Ana Rago	The Date - Dated Girls Remixes                    	2002	trip hop            	85    	188     
+The Space Between               	DAVE MATTHEWS BAND  	The Gorge                                         	2001	jam band            	85    	293     
+The Keys                        	Jerry Goldsmith     	L.A. Confidential                                 	1997	soundtrack          	130   	110     
+Man  On The Side                	Bill Perry          	Raw Deal                                          	2004	blues-rock          	107   	217     
+May The Good Lord Bless And Keep You	Jim Reeves          	Christmas Songbook                                	2000	country gospel      	87    	155     
+Foam Born (A) The Backtrack (Album Version)	Between The Buried And Me	Colors                                            	2007	alternative metal   	120   	133     
+The Silver Gate                 	Dark Fortress       	Eidolon                                           	2008	sympho black metal  	116   	409     
+Answer In The Question          	MxPx                	The Ever Passing Moment                           	2000	christian rock      	130   	129     
+Take The Wheel                  	Pacha Massive       	If You Want it                                    	2009	trip hop            	102   	211     
+Down On The Farm (2006 Remastered Edit Version)	Little Feat         	The Best Of Little Feat                           	2006	blues-rock          	97    	228     
+Groovin' In The Midnight        	Maxi Priest         	Best Of Maxi Priest                               	1991	lovers rock         	61    	301     
+Send Me The Pillow You Dream On 	Hank Locklin        	Super Box Of Country - 35 Country Classics From the 50's_ 60's_ 70's And 80's	1960	honky tonk          	122   	143     
+The Mojo                        	J.B. Lenoir         	The Very Best Of                                  	2001	chicago blues       	99    	176     
+Till There Was You (John Creamer & Stephane K Remix)	Rachael Starr       	Till There Was You                                	2005	progressive house   	127   	608     
+"Theme From ""Come September"" (LP Version)"	Bobby Darin         	Things & Other Things                             	2003	brill building pop  	108   	155     
+Doomed To Walk The Earth        	Swallow The Sun     	Hope                                              	2007	sympho black metal  	165   	509     
+The Murder Prologue             	Steve Vai           	Sound Theories Vol. I & II                        	2007	instrumental rock   	169   	69      
+The Jumping Master              	Mikey Dread         	World War III                                     	1981	roots reggae        	144   	309     
+Rock The House (Explicit)       	Gorillaz            	Gorillaz                                          	2001	hip hop             	171   	249     
+(The Grave Prelude)             	Mobb Deep           	The Infamous                                      	1995	gangster rap        	93    	50      
+Function Of The Sun             	The Ruby Suns       	The Ruby Suns                                     	2005	experimental rock   	42    	70      
+The Last Round                  	Amoral              	Wound Creations                                   	2004	death metal         	141   	520     
+The Second Summer Of Love       	Danny Wilson        	Bebop Moptop                                      	1989	british pop         	196   	167     
+The World In My Hands (We Are One)	SNoe!               	Welcome To Tomorrow                               	1994	pop rap             	118   	315     
+The One                         	Miguel Migs         	Colorful You                                      	2002	progressive house   	104   	284     
+Poppin' Them Thangs             	G-Unit              	Hot Joints 2                                      	2003	rap                 	88    	242     
+The Benevolent Path             	Vulture Industries  	The Dystopia Journals                             	2007	avantgarde metal    	100   	379     
+Every You Every Me (Infected By The Scourge Of The Earth)	Placebo             	Every You Every Me                                	1999	british pop         	136   	237     
+Music Is The Healing Force Of The Universe	Albert Ayler        	Nuits De La Fondation Maeght 1970                 	1969	free jazz           	71    	632     
+Till The End Of The Day (Alternate Mix)	Big Star            	Keep An Eye On The Sky                            	2009	power pop           	144   	133     
+Presenting The Eight Wonder Of The World	Max Steiner         	King Kong                                         	1993	soundtrack          	134   	24      
+Shoot The Dog                   	George Michael      	Twenty Five                                       	2004	rock                	223   	308     
+The End Of The Line             	Metallica           	Broken_ Beat & Scarred                            	2008	speed metal         	111   	472     
+Music Of The Sun                	Rihanna             	Music Of The Sun                                  	2005	dance pop           	85    	235     
+Intro 2/ Kick Out The Jams (LP Version)	MC5                 	Kick Out The Jams                                 	1969	garage rock         	145   	172     
+Come Out Into The Open          	Neil Innes          	Re-Cycled Vinyl Blues                             	1995	pop rock            	140   	222     
+A Sailboat In The Moonlight     	Arthur Tracy        	Street Singer                                     	1993	vaudeville          	58    	173     
+Like Dylan In The Movies        	Belle and Sebastian 	The BBC Sessions                                  	1996	indie pop           	104   	250     
+The Blue Side of The Sun        	Sigmatropic         	Dark Outside                                      	2007	post rock           	128   	263     
+The Healer                      	Death SS            	The 7th Seal                                      	2006	heavy metal         	102   	258     
+The Dance Of Europe             	Dave Brockie Experience	Diarrhea Of A Madman                              	2001	shock rock          	99    	135     
+We Have All The Time In The World	Fun Lovin' Criminals	Come Find Yourself                                	1996	blues-rock          	91    	221     
+Birth Of The Falls              	Stephen Warbeck     	Dreamkeeper                                       	2003	soundtrack          	116   	123     
+The Burning Season (Live)       	Primordial          	A Journey's End                                   	1998	folk metal          	118   	508     
+(Prayer Is The Key To Heaven) Faith Unlocks The Door	Don Gibson          	I Can't Stop Loving You                           	1959	country rock        	81    	151     
+Strip The Soul (album version)  	Porcupine Tree      	In Absentia                                       	2002	experimental rock   	154   	441     
+All The Things You Are          	Eliane Elias        	Solos And Duets                                   	1995	brazilian jazz      	176   	201     
+The Hustle                      	The Pharcyde / Big Boy / Schmooche Cat / Randy Mack	Labcabincalifornia                                	1995	rap                 	95    	334     
+The One I Got                   	Jonny Lang          	Long Time Coming                                  	2003	blues-rock          	136   	208     
+The End. [Live In Mexico]       	My Chemical Romance 	The Black Parade Is Dead!                         	2008	emo                 	92    	154     
+The Cleansing Apparatus         	A Different Breed of Killer	I_ Colossus                                       	2008	death core          	192   	187     
+Hunter And The Hunted (Live)    	Simple Minds        	Silver Box                                        	1983	new wave            	106   	352     
+Carry The Weight                	Xzibit              	At The Speed Of Life                              	1996	gangster rap        	90    	252     
+The Order Of Death              	Public Image Ltd    	This Is What You Want . . . This Is What You Get  	1984	dance rock          	102   	288     
+The Epi-Pen                     	Alexandre Desplat   	Firewall                                          	2006	soundtrack          	39    	239     
+Over The River                  	Bitty McLean        	Natural High                                      	1995	lovers rock         	127   	216     
+Catcher In The Rye              	Guns N' Roses       	Chinese Democracy                                 	2008	heavy metal         	85    	352     
+Poisonous (Edited) (Feat. Devin The Dude)	Dilated Peoples Featuring Devin The Dude	This Way                                          	2004	turnablism          	178   	221     
+The Letters                     	Rachel Portman      	The Sisterhood of the Traveling Pants 2           	2008	soft rock           	91    	161     
+Back Then                       	BoDeans             	Mr. Sad Clown                                     	2010	roots rock          	147   	216     
+The Hunter                      	Paul Rogers         	LIVE IN GLASGOW                                   	1993	blues-rock          	134   	265     
+The Flight of the serpentarius  	Bruno Sanfilippo    	Sons of the Light                                 	1991	chill-out           	146   	291     
+The Battle Of New Orleans       	Johnny Horton       	100 Country Classics                              	1959	country rock        	179   	148     
+The Beautiful Shepherdess of Arcadia	The Baltimore Consort	A Trip to Killburn                                	1996	early music         	130   	614     
+Nothing's The Same (2002 Digital Remaster)	Gary Moore          	After Hours                                       	1992	blues-rock          	86    	306     
+Living The Dream                	D:Fuse              	Begin                                             	2004	progressive house   	131   	352     
+Under The Palms                 	Photek              	Solaris                                           	2000	jungle music        	105   	157     
+The Other Side                  	Super700            	Lovebites                                         	2009	pop rock            	64    	47      
+The Date ( LP Version )         	Scott Weiland       	12 Bar Blues                                      	1998	post-grunge         	112   	321     
+Deviate From The Form           	Scar Symmetry       	Pitch Black Progress                              	2006	death metal         	120   	326     
+The Things That I Used To Do    	Guitar Slim         	And... R&B was born                               	1953	r&b                 	96    	183     
+The Four Big Ones (Essential Authors And Works)	Black Debbath       	Welcome To Norway                                 	2001	blues               	124   	265     
+Ready For The Floor (Radio Edit)	Hot Chip            	101 Running Songs                                 	2008	dance rock          	128   	202     
+The Attitude Song               	Steve Vai           	Live In London                                    	1984	instrumental rock   	116   	693     
+It Came Upon The Midnight Clear 	Gold City           	FANtastic Christmas                               	1994	southern gospel     	145   	173     
+Meet Me In The Bathroom         	The Strokes         	Room On Fire                                      	2003	indie rock          	93    	177     
+The Stranger                    	James Horner        	The Missing                                       	2003	rock                	186   	231     
+The Tarnished Angels (remastered)	Fehlfarben          	Die Platte Des Himmlischen Friedens               	1991	new wave            	91    	330     
+Drop The Hammer                 	The Gone Jackals    	Bone To Pick                                      	1995	blues-rock          	99    	220     
+Follow The Light (Radio Edit)   	Sub Focus           	Rock It                                           	2009	breakbeat           	86    	214     
+Above The Rainbow               	Flora Purim         	Encounter                                         	1994	latin jazz          	173   	208     
+When The Saints Go Marching In  	Precious Bryant     	Fool Me Good                                      	2002	blues               	130   	164     
+The Greeting Song (Album Version)	Red Hot Chili Peppers	Blood Sugar Sex Magik                             	1991	rap rock            	134   	193     
+Night Won't Last Forever_ The (Kingdom Come Album Version)	Charlie Peacock     	Kingdom Come                                      	1999	ccm                 	153   	355     
+The Son Of Hickory Holler's Tramp	Kenny Rogers        	The Best Of Kenny Rogers                          	1977	country rock        	174   	188     
+That Blows My Mind (Slammin' and Way Out There!)	The Gone Jackals    	Blue Pyramid                                      	1998	blues-rock          	177   	228     
+Upon The Shores [Explicit]      	Trivium             	Shogun                                            	2008	alternative metal   	100   	321     
+The Chance                      	Julie Roberts       	Julie Roberts                                     	2004	alternative country 	139   	287     
+Strange Way To Save The World   	4Him                	Chapter One .. A Decade                           	2000	ccm                 	120   	270     
+Is It The Skin I'm In?          	Lyrics Born         	Everywhere At Once                                	2008	hip hop             	151   	233     
+The Never-Ending Why            	Placebo             	Bright Lights                                     	2009	british pop         	118   	221     
+Trouble In The City             	J.J. Cale           	#8                                                	1983	blues-rock          	133   	202     
+The Blinding Sun                	Gustavo Santaolalla 	Babel - Music From And Inspired By The Motion Picture	2006	folk                	90    	117     
+Keep The Change                 	Joe Bataan          	Call My Name                                      	2005	salsa               	104   	199     
+There She Goes Again            	R.E.M.              	Murmur - Deluxe Edition                           	1983	jangle pop          	138   	163     
+The Gift                        	Natalie Cole        	Dangerous                                         	1985	vocal jazz          	115   	194     
+Don't Stop The Music            	Michael Stanley Band	Heartland                                         	1980	heartland rock      	150   	218     
+The Rock                        	Atomic Rooster      	Heavy Soul                                        	1971	hard rock           	143   	269     
+See The Light                   	The Jeff Healey Band	Master Hits                                       	1988	blues-rock          	111   	267     
+The Happy Organ                 	"Dave ""Baby"" Cortez"	Fill It! - I Love the Fifties                     	1976	instrumental rock   	185   	125     
+The Song From Moulin Rouge      	Percy Faith And His Orchestra	The Fabulous Fifties Vol 6                        	1953	orchestra           	55    	220     
+As The Sleeper Awakes           	Soilwork            	Sworn To A Great Divide                           	2007	death metal         	113   	258     
+Pig Meat On The Line            	Memphis Minnie      	Queen Of The Delta Blues_ Volume 2 (B)            	1997	country blues       	136   	156     
+They Have a Name                	The Chap            	Mega Breakfast                                    	2008	future jazz         	149   	145     
+Over The Edge                   	Akon                	Freedom                                           	2008	hip hop             	126   	266     
+If I Ruled The World            	Regina Belle        	Lazy Afternoon                                    	2004	vocal jazz          	67    	274     
+We March To The Beat Of Indifferent Drum	NOFX                	Wolves In Wolves' Clothing                        	2006	punk                	94    	158     
+The True Beast                  	All Shall Persih    	The Price Of Existence                            	2006	death core          	99    	215     
+The Modern World                	The Jam             	The Jam Story                                     	1977	british pop         	159   	150     
+There Will Be Blood Tonight     	Lizzy Borden        	Deal With The Devil                               	2000	heavy metal         	115   	235     
+The Unidentified Flying Object  	Perrey And Kingsley 	The Out Sound From Way In!                        	1988	easy listening      	140   	119     
+The Deceived                    	Trivium             	Ember To Inferno                                  	2004	alternative metal   	105   	360     
+Then Came You                   	Boogie Pimps        	Then Came You                                     	2007	hard house          	85    	333     
+Leaving The Docks               	Zbigniew Preisner   	The Secret Garden                                 	1993	classic rock        	120   	87      
+Get Me To The Church On Time    	Shelly Manne        	1954-56 Combinations                              	1996	hard bop            	121   	255     
+Theresa                         	Portable            	Distance                                          	2003	post-grunge         	116   	362     
+Heal (The Separation) [PM Dawn Alt. Lead Mix]	The Shamen          	Heal (The Separation)                             	1996	tech house          	109   	280     
+The Cross That Bears His Name   	Cheri Keaggy        	Child of the Father                               	1994	ccm                 	97    	262     
+The Journey North               	Michael Gettel      	The Journey North                                 	1999	chamber jazz        	94    	338     
+The Future Has Arrived          	The All American Rejects	Meet The Robinsons Original Soundtrack (French Version)	2007	emo                 	146   	185     
+The Majesty Of Rock             	Spinal Tap          	Break Like The Wind                               	1992	parody              	129   	235     
+Reason With The Beast           	Shriekback          	Cormorant                                         	2005	alternative dance   	100   	113     
+(Everybody's Waiting For) The Man With the Bag	Mannheim Steamroller	Christmasville                                    	2008	instrumental pop    	154   	149     
+Memory In The Snow              	Michael Gettel      	Places In Time                                    	1992	chamber jazz        	138   	221     
+Got The Blues                   	Blind Lemon Jefferson	The Complete Classic Sides Remastered: Chicago 1926 Disc A	1926	country blues       	101   	175     
+The Girl From Ipanema (Garota De Ipanema)	Paula Santoro       	Jazz Express - Bossa Nova Nights                  	2006	brazilian pop music 	129   	192     
+The Line                        	The Small Knives    	Rain On Tin                                       	2004	melbourne           	167   	208     
+From The Blind (LP Version)     	Daath               	The Hinderers                                     	2006	technical death metal	97    	230     
+State Of The Union              	Rise Against        	Siren Song Of The Counter-Culture                 	2004	hardcore punk       	132   	139     
+The Saga Of Rita Joe            	Danilo Perez / Claus Ogerman	Across The Crystal Sea                            	2008	latin jazz          	100   	459     
+The Door                        	Silverchair         	Freak Show                                        	1997	post-grunge         	91    	213     
+These Days                      	Take It Back!       	Can't Fight Robots                                	2008	melodic hardcore    	135   	204     
+Wind In The Wire (Album Version)	Randy Travis        	Wind In The Wire                                  	1993	country gospel      	95    	211     
+The Gre(A)t Depression          	Anti-Flag           	The People or The Gun                             	2009	oi                  	146   	188     
+Now I'm All Over The Place_ Scoob (Album Version)	Frank Caliendo      	All Over The Place                                	2008	future jazz         	124   	433     
+Beauty And The Beast            	Nightwish           	Angels Fall First                                 	1997	sympho black metal  	78    	382     
+Dedicated To The One I Love     	The Shirelles       	Where Or When                                     	1960	doo-wop             	71    	127     
+The Letter That Johnny Walker Read	Asleep At The Wheel 	Kings Of The Texas Swing - Live                   	2002	western swing       	122   	238     
+These Days                      	Ayo                 	Joyful                                            	2006	neo soul            	82    	288     
+Slip Out The Back (Album Version)	Fort Minor (Featuring Mr. Hahn)	The Rising Tied                                   	2005	rap metal           	90    	236     
+The Earth Will Shake            	Thrice              	Live At The House Of Blues                        	2005	post-hardcore       	126   	329     
+The Same Old Innocence          	Architecture In Helsinki	Places Like This                                  	2007	twee pop            	126   	210     
+If This Is The End              	Jeff Scott Soto     	Lost In The Translation                           	2004	symphonic rock      	105   	281     
+Escape From The Underrealm      	Tilman Sillescu     	Battleforge                                       	2008	video game music    	120   	123     
+I'm The Man (Explicit) (Feat. Jeru The Damaja And Lil Dap)	Gang Starr Featuring Jeru The Damaja And Lil Dap	Daily Operation                                   	1992	jazz rap            	95    	244     
+The Croppy Boy                  	The Irish Tenors    	Live From Ellis Island                            	2001	irish folk          	142   	283     
+The Sweetest Curse              	Baroness            	Blue Record                                       	2009	sludge metal        	176   	270     
+A Crow Left Of The Murder       	Incubus             	Live in Japan 2004                                	2004	funk metal          	88    	227     
+Conker The King                 	Robin Beanland/Dweezil Zappa/Nile Rodgers/Rabbit In The Moon	Conker: Live And Reloaded (Original Soundtrack)   	2005	video game music    	0     	131     
+Harmony Of The Forest           	Kitaro              	Thinking Of You                                   	1999	chill-out           	98    	382     
+Couldn't Stand The Weather      	Stevie Ray Vaughan And Double Trouble	3 CD Slipcase                                     	1985	texas blues         	121   	281     
+The Lifestyle That Got Away     	The High Strung     	Ode to the Inverse of the Dude                    	2009	post-grunge         	95    	153     
+Wrong End Of The Rainbow        	Ronnie Milsap       	Inside Ronnie Milsap                              	1982	country rock        	69    	242     
+These Four Walls                	Shawn Colvin        	These Four Walls                                  	2006	country rock        	165   	177     
+Red Sails In The Sunset         	Arthur Tracy        	Street Singer                                     	1993	vaudeville          	104   	180     
+You Beat The Hell Outta Me      	The Motors          	Approved By The Motors                            	1977	power pop           	174   	207     
+Touch The Sky                   	Kanye West / Lupe Fiasco	Touch The Sky                                     	2010	hip hop             	106   	236     
+The Story Of An Artist          	Daniel Johnston     	The Late Great Daniel Johnston: Discovered Covered	1982	power pop           	106   	296     
+All For The Sake Of The Song    	Roger Creager       	Long Way To Mexico                                	2003	honky tonk          	80    	277     
+Intro/Chamber The Cartridge     	Rise Against        	The Sufferer & The Witness                        	2006	hardcore punk       	109   	214     
+Must Have Been The Devil        	Otis Spann          	Windy City Blues                                  	1990	piano blues         	99    	160     
+The Carrying Arms               	The Antlers         	In the Attic of the Universe                      	2007	chamber pop         	150   	107     
+Skiff For The Suits             	Arsonists Get All The Girls	Portals                                           	2009	death core          	166   	218     
+The Magic Violin                	Hot Club Of Cowtown 	Wishful Thinking                                  	2009	western swing       	148   	163     
+People Make The World           	The Box Tops        	The Letter/Neon Rainbow                           	1967	blue-eyed soul      	110   	148     
+The Darkness (Komor Kommando Mix)	Zombie Girl         	Endzeit Bunkertracks - Act IV: The Alfa Matrix Selection	2009	electro             	120   	256     
+The Lie                         	Bad Religion        	Process Of Belief                                 	2002	hardcore punk       	140   	138     
+The Door                        	Keb' Mo'            	The Door                                          	2000	blues               	104   	236     
+Here Comes The Big Parade       	Harry Connick_ Jr.  	She                                               	1994	jazz                	138   	251     
+Let's Blame The Lightman        	GWAR                	Carnival Of Chaos                                 	1997	comedy rock         	169   	189     
+Livin' On The Edge              	Aerosmith           	A Little South Of Sanity                          	1993	blues-rock          	101   	324     
+The Kingdom - Titles            	Danny Elfman        	The Kingdom                                       	2007	soundtrack          	85    	269     
+The Devil Made Me Do Dat (LP Version)	Young-Holt Unlimited	Mellow Dreamin'                                   	1970	soul jazz           	166   	176     
+Kick Out The Jams               	Rage Against The Machine	Live at the Grand Olympic Auditorium              	2000	rap metal           	140   	201     
+The Big Stall                   	Theodore Shapiro    	Fun With Dick And Jane                            	2006	country blues       	124   	82      
+I'm On The Run                  	JennyAnyKind        	Peas And Collards                                 	2003	alternative rock    	150   	326     
+The World Turned Upside Down    	Coldplay            	Fix You                                           	2005	piano rock          	136   	269     
+Give The People                 	EPMD                	Business As Usual                                 	1990	hip hop             	98    	310     
+The Devil                       	The Rapture         	Pieces Of The People We Love                      	2006	alternative dance   	119   	277     
+Smoke In The Air (A Cappella)   	C.L. Smooth         	American Me 12                                    	2006	hip hop             	100   	185     
+The Tube                        	Spectra Soul        	Shogun Assassins EP Vol. 3                        	2008	dubtronica          	85    	303     
+The Last Man On Earth           	Schoolyard Heroes   	Abominations                                      	2007	horror punk         	117   	202     
+When The Levee Breaks           	W.A.S.P.            	The Crimson Idol                                  	1992	heavy metal         	144   	426     
+Guns And The Young              	Mighty Mighty Bosstones	More Noise And Other Disturbances                 	1992	ska punk            	143   	142     
+The Way                         	Saigon Kick         	Live Around The World 1991 - 1996                 	1993	hard rock           	58    	368     
+Help There's A Fire             	Jason & The Scorchers	Fervor / Lost & Found                             	1983	country rock        	184   	172     
+Antidote For The Underdog       	Less Than Jake      	GNV FLA                                           	2008	ska punk            	120   	147     
+Play The Part                   	Eyes Set to Kill    	Broken Frames                                     	2010	happy hardcore      	97    	158     
+Towin' The Line                 	fIREHOSE            	Flyin' The Flannel                                	1991	alternative rock    	90    	167     
+The Chosen Legacy               	Dimmu Borgir        	In Sorte Diaboli                                  	2007	black metal         	150   	259     
+Keep The Circle Around          	Inspiral Carpets    	Greatest Hits                                     	1999	indie rock          	150   	230     
+Out In The Woods                	Leon Russell        	Retrospective                                     	1976	blues-rock          	158   	218     
+Away From The Sky               	Rickie Lee Jones    	Flying Cowboys                                    	1989	folk rock           	87    	331     
+The Ghost At #1                 	Jellyfish           	Best!                                             	2006	jangle pop          	169   	216     
+Night Falls (The Weight Of It)  	Strata              	Strata Presents The End Of The World              	2007	post-grunge         	125   	201     
+Willie And The Pig              	The Grease Band     	Grease Band & Amazing Grease                      	1971	swamp rock          	174   	254     
+On The Boards                   	Taste               	On The Boards                                     	1970	blues-rock          	161   	362     
+Let's Seize The Time            	Jimmy Cliff         	The Universal Masters Collection                  	1973	reggae              	122   	301     
+Why Do All Girls Think They're Fat (Album)	Reel Big Fish       	Monkeys For Nothin' And The Chimps For Free       	2007	ska punk            	159   	153     
+The Earth Will Shake            	Thrice              	Vheissu                                           	2005	post-hardcore       	125   	268     
+Prequel To The Sequel (Album Version)	Between The Buried And Me	Colors                                            	2007	alternative metal   	132   	516     
+The House Is Rockin'            	Stevie Ray Vaughan And Double Trouble	In Step                                           	1994	texas blues         	170   	168     
+The Race                        	Bikini Machine      	The Full Album                                    	2009	future jazz         	109   	280     
+The Raggle Taggle Gypsy         	The Chieftains      	Further Down The Old Plank Road                   	2003	irish folk          	210   	187     
+The Remembrance Ballad (Album Version)	Atreyu              	The Curse                                         	2004	post-hardcore       	151   	267     
+Diamond In The Rough            	Syl Johnson         	The Complete Syl Johnson on Hi Records            	2000	disco               	144   	176     
+Running On The Rocks            	Shriekback          	Big Night Music                                   	1986	alternative dance   	157   	297     
+Knowing You'll Be There         	Gaither Vocal Band  	The Best Of The Gaither Vocal Band                	2003	ccm                 	85    	276     
+The Ava Song                    	Francis Dunnery     	Man                                               	2001	singer-songwriter   	101   	257     
+Are You Putting Me On The Shelf 	Don & Juan          	Twirl Records Story Volume 10                     	1995	doo-wop             	141   	136     
+The Melting Moon (Edit)         	VHS Or Beta         	The Melting Moon                                  	2004	disco               	126   	224     
+What Drives The Weak            	Shadows Fall        	The War Within                                    	2004	power metal         	84    	283     
+End Of The Beginning            	30 Seconds To Mars  	A Beautiful Lie + 30 Seconds To Mars              	2002	rock                	98    	277     
+Burning In The Aftermath        	The Suicide Machines	A Match & Some Gasoline                           	2003	ska punk            	115   	95      
+Cry Of The Earth                	Cybertribe          	Sacred Memories                                   	1998	chill-out           	160   	387     
+Village Attack/ The Arrest      	Kitaro              	Heaven & Earth                                    	1993	chill-out           	143   	81      
+Start The Fire                  	Margaret Becker     	The Reckoning                                     	1989	ccm                 	149   	261     
+Music For The Head              	Porcupine Tree      	On The Sunday Of Life                             	1991	experimental rock   	44    	162     
+The Real Trick                  	Slackbaba           	Perverting Mankind                                	2010	chill-out           	120   	330     
+The Wreckage Intro (Album Version)	Throw The Fight     	In Pursuit of Tomorrow                            	2008	alternative metal   	98    	23      
+Murder In The Graveyard         	Screaming Lord Sutch	Monster Rock                                      	1982	psychobilly         	144   	184     
+For The Good Times              	Dart                	Don't Let The Bastards Get You Down               	2002	post-grunge         	148   	340     
+On The Road Again               	The Sonics          	Maintaining My Cool                               	1967	rock 'n roll        	154   	108     
+Runnin' Through The Jungle - Shootin' The Blues	Willy DeVille       	Loup Garou                                        	1996	blues-rock          	141   	227     
+I Love The Life I'm Living      	Slim Harpo          	The Excello Singles Anthology                     	1993	harmonica blues     	93    	153     
+The Sun Shines From You         	Teenage Fanclub     	Howdy!                                            	2000	power pop           	127   	204     
+There Will Come A Day (Album Version)	Faith Hill          	There You'll Be                                   	2001	country             	154   	253     
+Down At The Old Corral (Album Version)	Randy Travis        	Wind In The Wire                                  	1993	country gospel      	104   	198     
+The Call                        	Backstreet Boys     	Black & Blue                                      	2000	teen pop            	103   	236     
+Do You Know? (The Ping Pong Song)	Enrique Iglesias    	Big Summer Tunes                                  	2007	dance pop           	114   	222     
+Long Live The Party             	Andrew W.K.         	The Wolf                                          	2003	alternative metal   	191   	240     
+The Wonderful World Of The Young	Danny Williams      	Collection                                        	1998	ballad              	77    	168     
+The Mission                     	Stephen Marley / Damian Marley	Mind Control                                      	2008	roots reggae        	115   	273     
+Hope For The Fallen             	Call To Preserve    	From Isolation                                    	2008	straight edge       	158   	175     
+Let's Lock The Door (And Throw Away The Key)	Jay & The Americans 	Come A Little Bit Closer                          	1990	soft rock           	131   	149     
+All The Rage (Clean Album Version)	Funeral For A Friend	Hours                                             	2005	post-hardcore       	190   	217     
+The People You Care For         	John Ottman         	Superman Returns Music From The Motion Picture [Digital Version]	2006	acid jazz           	61    	205     
+Look Up At The Stars And You're Gone	Evergreen Terrace   	Losing All Hope Is Freedom                        	2001	melodic hardcore    	112   	159     
+The More I See You              	Eliane Elias        	Bossa Nova Stories                                	2009	brazilian jazz      	86    	251     
+The Three-Dimensional Shadow    	Scar Symmetry       	Holographic Universe                              	2008	death metal         	110   	237     
+We Are The Ones (Lounge Version)	Zombie Girl         	Blood_ Brains_ & Rock'N'Roll (Limited)            	2007	electro             	123   	273     
+Dance Into The Light (LP Version)	Phil Collins        	Dance Into The Light                              	1996	soft rock           	87    	262     
+"Return Of The ""G"             	OutKast             	Aquemini                                          	1998	dirty south rap     	156   	289     
+Into The Groove                 	Madonna             	Celebration                                       	1985	dance pop           	116   	285     
+You Got Me (The Juan Maclean Dub)	VHS Or Beta         	You Got Me                                        	2006	disco               	125   	501     
+The Planet (Explicit)           	Gang Starr          	Hard To Earn                                      	1994	jazz rap            	209   	316     
+In The Rain                     	Pedro Luis e a Parede	Astronauta Tupy                                   	1997	samba               	92    	151     
+Back From The Garden (Live)     	S.U.P               	To Live Alone                                     	2001	doom metal          	147   	320     
+Reaching For The Best           	The Exciters        	Reaching For The Best                             	1994	all-female          	137   	194     
+Do You See The Light (Deep Ethno Mix)	SNoe!               	Attack - The Remixes Part 2                       	1996	pop rap             	131   	293     
+Take The Veil Cerpin Taxt       	The Mars Volta      	Deloused in the Comatorium                        	2003	experimental rock   	174   	521     
+Turn The Heat Up                	Bobaflex            	Apologize For Nothing                             	2005	rap metal           	93    	147     
+Lost In The Funhouse Again      	Michael Stanley Band	You Break It...You Bought It!                     	1975	heartland rock      	140   	220     
+We're Almost There              	Michael Jackson     	The Real Thing: The Jackson 5                     	1975	motown              	187   	222     
+The Frail                       	Nine Inch Nails     	Things Falling Apart                              	1999	industrial metal    	130   	168     
+The Legend of Yellow Boobie     	Year of Desolation  	Your Blood_ My Vendetta                           	2005	melodic death metal 	223   	337     
+Here Comes The Hotstepper       	Ini Kamoze          	Massive Reggae                                    	1995	dancehall           	100   	248     
+Ring The Alarm                  	Beyonce             	The Beyonce Experience Live Audio                 	2006	hip hop             	113   	161     
+Dieter's Theme                  	Klaus Badelt        	Rescue Dawn                                       	2007	chill-out           	119   	203     
+That's The Kind Of Baby For Me  	Eddie Cantor        	All Time Greats                                   	2000	easy listening      	122   	145     
+Rock Around The Christmas Tree  	Daniel Johnston     	Lost And Found                                    	2006	power pop           	133   	130     
+Watch Out for The Birdsongs     	Goldfish            	Coming Home                                       	2007	chill-out           	139   	159     
+The Jezebel Spirit              	Brian Eno And David Byrne	New Romantics                                     	1981	art rock            	118   	296     
+What If I Forget The Champagne  	Stanley Clarke      	East River Drive                                  	1998	jazz funk           	123   	312     
+At The Movies (1991 Digital Remaster)	Bad Brains          	Rock For Light                                    	1983	hardcore punk       	127   	136     
+Where Have All The Clowns Gone  	Michael Stanley Band	You Break It...You Bought It!                     	1975	heartland rock      	167   	257     
+James (Hold The Ladder Steady)  	SUE THOMPSON        	Sue Thompson - Her Very Best                      	1985	pop rock            	137   	124     
+Lonesome To The Bone            	Johnny Cash         	Wanted Man: The Johnny Cash Collection            	1974	honky tonk          	170   	162     
+Standing In The Shower... Thinking ( LP Version )	Jane's Addiction    	Nothing's Shocking                                	1988	alternative metal   	223   	185     
+How Beautiful (Cry For The Desert Album Version)	Twila Paris         	Cry For The Desert                                	1990	ccm                 	105   	290     
+Are You There (With Another Girl)	Burt Bacharach      	Reach Out                                         	1967	brill building pop  	115   	175     
+They Came To Boston             	Mighty Mighty Bosstones	More Noise And Other Disturbances                 	1992	ska punk            	205   	211     
+The Christmas Song              	Mannheim Steamroller	Christmas Song                                    	2009	instrumental pop    	96    	199     
+I'm So Bored With The U.S.A.    	The Clash           	The Future Is Unwritten                           	1977	new wave            	203   	140     
+The Climb/Paranoia              	The Pharcyde        	Humboldt Beginnings                               	2004	rap                 	161   	247     
+The Fundamental Alienation      	Dimmu Borgir        	In Sorte Diaboli (Deluxe)                         	2007	black metal         	112   	317     
+Party Til The Cows Come Home    	Elvin Bishop        	Gettin' My Groove Back                            	2005	blues-rock          	150   	254     
+The White's Bedroom - Fire Escape	The Plasmatics      	Maggots: The Record                               	2000	trip hop            	121   	121     
+CNN War Theme                   	Monster Magnet      	Monolithic baby!                                  	2004	stoner metal        	146   	217     
+The Obsession                   	The James Taylor Quartet	The Oscillator                                    	2003	jazz funk           	204   	283     
+Before The uns Came             	Behemoth            	Demigod                                           	2004	black metal         	85    	178     
+The Haunting                    	The Misfits         	American Psycho                                   	1997	horror punk         	212   	85      
+Anything's Better Than Feelin' The Blues	Martina McBride     	Emotion                                           	1999	country             	40    	181     
+The Think Drink Theme           	The Harvey Averne Dozen	Viva Soul                                         	1967	boogaloo            	92    	166     
+I Hope The Weather Stays Fine (Remix)	The Dylans          	The Dylans                                        	1991	indie pop           	106   	410     
+The Drug Suite                  	Stew                	The Naked Dutch Painter And Other Songs           	2002	cabaret             	96    	569     
+The Meantime                    	Phantom Planet      	Live 2004                                         	2004	power pop           	122   	209     
+I Like The Way                  	Tommy James And The Shondells	Anthology                                         	1967	brill building pop  	100   	161     
+Working On The Highway          	Bruce Springsteen   	Born In The U.S.A.                                	1984	heartland rock      	183   	191     
+Devil In The Wood Pile          	Noah Lewis          	Harmonica Blues                                   	2002	ghetto tech         	119   	169     
+End Of The Age                  	Becoming The Archetype	Dichotomy                                         	2008	christian metal     	85    	389     
+The Dropsonde                   	Caspian             	The Four Trees                                    	2007	space rock          	131   	125     
+Beginning Of The End            	Cockney Rejects     	Out Of The Gutter                                 	1987	oi                  	165   	250     
+The Monkey King                 	William Orbit       	Strange Cargo III                                 	1993	progressive house   	95    	315     
+The Beginning (Giro E Giro Mix) 	Seal                	The Beginning                                     	1991	dance pop           	123   	368     
+The Blackest Years (CD only hidden track)	The Distillers      	The Distillers                                    	2000	grunge              	161   	448     
+Take The Long Way Home          	Faithless           	Live At Alexandra Palace                          	1998	progressive house   	130   	275     
+Between The Worlds              	Be Bop Deluxe       	Futurama                                          	1975	art rock            	142   	197     
+The Suit                        	Public Image Ltd    	Metal Box                                         	1979	dance rock          	124   	209     
+Horns Of The Bull               	Penguin Cafe Orchestra	Signs Of Life                                     	1987	chamber jazz        	191   	275     
+The Ocean (Live Version)        	Zebra               	Zebra Live                                        	1990	heavy metal         	120   	299     
+They Reminisce Over You (Single Version)	Pete Rock & C.L. Smooth	Mecca And The Soul Brother                        	1992	jazz rap            	101   	286     
+Lost In The Future              	Sneaky Sound System 	Sneaky Sound System                               	2008	alternative dance   	130   	225     
+I Am The Walrus                 	Spooky Tooth / Mike Harrison	That Was Only Yesterday - An Introduction To      	1970	blues-rock          	134   	384     
+The Loco Motion                 	Little Eva          	Girls of the 60's                                 	2000	pop rock            	84    	149     
+The Hero Dies in This One       	The Ataris          	So Long_ Astoria                                  	2003	pop punk            	145   	246     
+Follow The Leader               	Eric B. & Rakim     	Gold                                              	1988	hip hop             	219   	335     
+The Future                      	Benga               	GetDarker Presents THIS IS DUBSTEP 2              	2006	dubstep             	87    	277     
+The Ambush                      	Open Hand           	You And Me                                        	2004	post-grunge         	154   	136     
+The Illusionist                 	Scar Symmetry       	Nuclear Blast Showdown 2006                       	2006	death metal         	150   	271     
+Slave To The Wage               	Placebo             	Black Market Music                                	2000	british pop         	142   	246     
+I Do (Chris The Greek Remix)    	Tina Ann            	Situations                                        	2003	progressive house   	134   	237     
+Memphis In The Meantime         	John Hiatt          	Greatest Hits: The A&M Years '87- '94             	1987	southern rock       	181   	239     
+Talk Of The Town                	Firehouse           	Hold Your Fire                                    	1992	glam metal          	119   	278     
+After The Fire                  	Klaus Badelt        	Rescue Dawn                                       	2007	chill-out           	56    	116     
+See The Lights (2002 Digital Remaster)	Simple Minds        	Real Life                                         	1991	new wave            	125   	261     
+Half The Fun                    	Snow Patrol         	Final Straw                                       	2004	indie rock          	142   	174     
+The Flame                       	Chimaira            	Resurrection                                      	2007	groove metal        	150   	323     
+Key To The Highway              	Freddie King        	The Four Kings Of Blues Guitar                    	1971	texas blues         	159   	332     
+Don't Sit Under The Apple Tree  	Barry Manilow Featuring The Glenn Miller Orchestra with Debra Byrd	Singin' With The Big Bands                        	1994	soft rock           	90    	172     
+The Spinward Marches            	The Lord Weird Slough Feg	Traveller                                         	2003	folk metal          	125   	82      
+The Coldest Days Of My Life     	The Chi-Lites       	The Chi-Lites Live In Concert                     	1972	disco               	139   	274     
+The Doug McComb Over            	A Tundra            	Joan of Arc Presents: Don't Mind Control          	2010	beat                	177   	271     
+Into The Mouth Of Hell We March [Explicit]	Trivium             	Shogun                                            	2008	alternative metal   	141   	352     
+Rock And Roll (Could Never Hip Hop Like This) Part 2 featuring Lord Finesse_ Mike Shonoda_ Chester Bennington_ Rahzel_ Qbert_ Grand Wizard Theodore & Jazzy Jay (Instrumental)	Handsome Boy Modeling School	White People                                      	2004	alternative dance   	118   	384     
+Mountain Theme                  	Bruce Rowland       	The Man from Snowy River                          	1982	easy listening      	120   	113     
+Goin' To The River              	Alice Cooper        	Live! (Digitally Remastered)                      	1982	shock rock          	140   	210     
+The Fourth Wish                 	Bruno Sanfilippo    	The New Kingdom                                   	2006	chill-out           	179   	398     
+The Earth Isn't Humming         	Thrice              	Live At The House Of Blues                        	2008	post-hardcore       	143   	349     
+Take The Time                   	Michael Stanley Band	MSB                                               	1982	heartland rock      	182   	335     
+There It Go (The Whistle Song)  	Juelz Santana       	What The Game's Been Missing!                     	2005	rap                 	100   	180     
+The Way I Am                    	Eminem              	The Marshall Mathers LP                           	2000	hip hop             	174   	289     
+From The Pain                   	Adam Richman        	Adam Richman Live at Maxwell's 02/28/2006         	2005	power pop           	127   	344     
+The Strongest Wind That Blows   	Shriekback          	Cormorant                                         	2005	alternative dance   	84    	286     
+The Darker Side                 	Lizzy Borden        	Appointment With Death                            	2007	heavy metal         	115   	379     
+Wake The Sleeper                	Uriah Heep          	Wake The Sleeper                                  	2008	heavy metal         	127   	212     
+On The Brink                    	Dinosaur Jr         	Without A Sound                                   	1994	indie rock          	145   	194     
+Prayer For The Dying (Live In Paris)	Seal                	Live In Paris                                     	2005	dance pop           	133   	304     
+Guys Do It All The Time         	Mindy McCready      	Super Hits                                        	1996	female vocalist     	165   	192     
+Only For The Young              	George Lopez        	Tall_ Dark & Chicano                              	2009	california          	75    	345     
+The Death Of Romance            	Zeromancer          	The Death Of Romance                              	2010	industrial rock     	117   	207     
+Rock The Night                  	Hellsongs           	Hymns In The Key Of 666                           	2008	twee pop            	124   	272     
+The Burp Heard 'Round The World 	James Newton Howard 	Nanny McPhee & The Big Bang                       	2010	instrumental pop    	84    	110     
+The Key                         	Melissa Auf der Maur	Out Of Our Minds                                  	2010	post-grunge         	121   	232     
+He Put The Hurt On Me           	Tina Britt          	Blue All The Way                                  	2006	chicago blues       	118   	177     
+The Dark Road                   	White Willow        	Signal To Noise                                   	2006	folk rock           	112   	257     
+The Scarifice Ceremony          	Max Steiner         	King Kong                                         	1993	soundtrack          	202   	145     
+Them No Care                    	Super Cat           	Don Dada                                          	1992	dancehall           	157   	215     
+All The Answers                 	Jesus Jones         	Never Enough - The Best Of Jesus Jones            	1989	dance rock          	110   	227     
+The Ballad Of Sleeping Beauty   	Sophie B. Hawkins   	Whaler                                            	1994	ballad              	105   	305     
+The Shaskeen / Gan Ainm         	Cherish The Ladies  	Cherish The Ladies: Irish Women Musicians in America	1999	irish folk          	118   	134     
+The 4th Dimension (LP Version)  	Devo                	Shout                                             	1984	rock                	144   	264     
+
+Enter 1 to search on year, 2 to search on title, 3 to search on artist, 4 to search on genre, and 0 to stop: 3
+
+You chose to search by artist. Please enter the name of the artist you would like to search for: NOARTIST
+You are searching for artists named NOARTIST.
+No entries match your query.
+
+Enter 1 to search on year, 2 to search on title, 3 to search on artist, 4 to search on genre, and 0 to stop: 3
+
+You chose to search by artist. Please enter the name of the artist you would like to search for: Che
+You are searching for artists named Che.
+
+Title                           	Artist              	Album                                             	Year	Tags                	Tempo 	Duration
+-----                           	------              	-----                                             	----	----                	----- 	--------
+You Know What They Do To Guys Like Us In Prison (Album Version)	My Chemical Romance 	Three Cheers For Sweet Revenge                    	2004	emo                 	93    	173     
+House Of Wolves (Album Version) 	My Chemical Romance 	The Black Parade                                  	2006	emo                 	127   	184     
+The End. [Live In Mexico]       	My Chemical Romance 	The Black Parade Is Dead!                         	2008	emo                 	92    	154     
+Xue Hua Chao                    	Hins Cheung         	Urban Emotions                                    	2008	cantonese pop       	149   	238     
+Nina Nina                       	Checo Feliciano And Joe King	Ketukuba                                          	2006	salsa               	87    	273     
+The Cross That Bears His Name   	Cheri Keaggy        	Child of the Father                               	1994	ccm                 	97    	262     
+Johnny Can't Dance              	Clifton Chenier     	Live! At Grant Street                             	2001	zydeco              	116   	281     
+Wo Ai Ni_ Zai Jian!             	Sammi Cheng         	La La La                                          	2004	cantonese pop       	98    	255     
+Right To Work                   	Chelsea             	Live And Loud                                     	1977	pop rock            	167   	200     
+Juguete                         	Cheo Feliciano      	Latin Nights                                      	1972	salsa               	165   	269     
+Right to Work (Live)            	Chelsea             	Punk In London                                    	1991	pop rock            	159   	145     
+Banana Man                      	C.J. Chenier        	Zydeco Champs                                     	1992	zydeco              	89    	189     
+Into My Eyes                    	Cherrelle           	The Right Time                                    	1999	disco               	145   	290     
+La Romance De La Pluie          	Maurice Chevalier   	MIMI                                              	2000	chanson             	130   	214     
+Interlude (Album Version)       	My Chemical Romance 	Three Cheers For Sweet Revenge                    	2004	emo                 	132   	57      
+The Shaskeen / Gan Ainm         	Cherish The Ladies  	Cherish The Ladies: Irish Women Musicians in America	1999	irish folk          	118   	134     
+Decide                          	Chelsea             	Live And Loud                                     	1979	pop rock            	86    	301     
+
+Enter 1 to search on year, 2 to search on title, 3 to search on artist, 4 to search on genre, and 0 to stop: 4
+
+You chose to search by genre. Please enter the name of the genre you would like to search for (lowercase): metal
+You are searching for songs tagged with metal.
+
+Title                           	Artist              	Album                                             	Year	Tags                	Tempo 	Duration
+-----                           	------              	-----                                             	----	----                	----- 	--------
+1492                            	Scarlet's Remains   	Scarlet's Remains                                 	2005	gothic metal        	170   	215     
+Korea (LP Version)              	Deftones            	White Pony                                        	2000	rap metal           	178   	203     
+You Live_ You Die               	Devanic             	Mask Industries                                   	2006	melodic death metal 	112   	210     
+Bury You                        	Lollipop Lust Kill  	My So Called Knife                                	2000	industrial metal    	153   	265     
+Empire Falls                    	Primordial          	All Empires Fall                                  	2007	folk metal          	129   	458     
+Phantoms In The Mirror          	W.A.S.P.            	The Crimson Idol                                  	1992	heavy metal         	116   	276     
+Cutdown                         	Bongzilla           	Amerijuanican                                     	2005	stoner metal        	91    	419     
+Ghastly Indoctrination          	Dark Fortress       	Seance                                            	2006	sympho black metal  	115   	459     
+Hell On High Heels              	Moetley Crue        	New Tattoo                                        	2000	heavy metal         	132   	260     
+Metamorphosis                   	Amoral              	Wound Creations                                   	2001	death metal         	129   	306     
+Hit The Lights                  	Metallica           	Some Kind Of Monster                              	1982	speed metal         	167   	252     
+A Closure in Infinity           	Goatwhore           	Funeral Dirge for the Rotting Sun                 	2003	black metal         	97    	224     
+Make Me Bad                     	Korn                	Crossing All Over Vol. 12                         	1999	rap metal           	110   	231     
+The First Cut Is The Deepest    	Little Angels       	Little Of The Past                                	1999	heavy metal         	85    	229     
+Chase The Light                 	Dope Stars Inc.     	Make A Star                                       	2006	nu metal            	154   	233     
+True Nature                     	Jane's Addiction    	Strays                                            	2003	alternative metal   	92    	229     
+Judgement Day                   	Dokken              	Lightning Strikes Again                           	2008	heavy metal         	124   	242     
+Sacrifice for the Slaughtergod  	Skeletonwitch       	Beyond the Permafrost                             	2007	speed metal         	201   	173     
+The Hanged Man                  	Moonspell           	Sin / Pecado                                      	1998	sympho black metal  	140   	386     
+Don't Know How To Be            	God Lives Underwater	Empty                                             	1995	industrial metal    	169   	215     
+Hel Vete                        	Finntroll           	Nattfoedd                                         	2004	heavy metal         	149   	255     
+Falling In Love                 	Uriah Heep          	Live In Europe                                    	1978	heavy metal         	165   	184     
+Guardians Of The Forest         	Wolfchant           	A Pagan Storm                                     	2007	viking metal        	210   	208     
+Black Diamond                   	Taking Dawn         	Time To Burn SE                                   	2010	glam metal          	144   	236     
+Over And Over                   	Heavenly            	Heavenly Vs. Satan                                	1990	power metal         	174   	206     
+Magdalaine                      	L.A. Guns           	Cocked & Re-Loaded (Millenium Edition)            	1989	heavy metal         	150   	398     
+45 Pounds                       	Hey Colossus        	Project: Death                                    	2007	stoner metal        	104   	251     
+Bed Crumbs                      	Fudge Tunnel        	In A Word                                         	1991	sludge metal        	120   	124     
+Mean Streak                     	Y&T                 	Yesterday & Today Live                            	1983	heavy metal         	165   	285     
+California_ Gracefully          	Every Time I Die    	Last Night In Town                                	2001	alternative metal   	93    	171     
+Thorns of Charon (Pt. 2) - Emerge from Hades	Astarte             	Doomed Dark Years                                 	1998	black metal         	156   	419     
+Bury Your Head                  	Saosin              	Saosin EP                                         	2005	alternative metal   	85    	212     
+Into Hiding                     	Amorphis            	Tales From The Thousand Lakes                     	1994	progressive metal   	130   	225     
+Guided By History               	Mithotyn            	Gathered Around The Oaken Table                   	1999	viking metal        	110   	391     
+Deep Sea Creature               	Mastodon            	Call of the Mastodon                              	2001	alternative metal   	173   	280     
+Contagious                      	Y&T                 	Contagious                                        	1987	heavy metal         	123   	201     
+White Feather                   	Wolfmother          	White Feather                                     	2009	stoner metal        	110   	212     
+Your Prophetic Throne Of Ivory  	Disembowelment      	Transcendence into the peripheral                 	1993	doom metal          	79    	460     
+Introduction (Album Version)    	Fort Minor          	The Rising Tied                                   	2005	rap metal           	122   	43      
+Theme III                       	Silent Stream Of Godless Elegy	Themes                                            	2000	doom metal          	162   	50      
+The Book of Disquiet            	Hey Colossus        	Project: Death                                    	2007	stoner metal        	84    	420     
+Pathfinders                     	Elvenking           	Wyrd                                              	2004	folk metal          	150   	322     
+Cry Yourself To Sleep           	War Babies          	War Babies                                        	1991	glam metal          	165   	285     
+Kitteldags                      	Finntroll           	Jaktens Tid                                       	2001	heavy metal         	110   	125     
+Nothing (Album Version)         	unloco              	Healing                                           	2001	alternative metal   	126   	163     
+So(u)l Invictus                 	Nightfall           	Lyssa - Rural Gods And Astonishing Punishments    	2004	doom metal          	105   	190     
+Use Of A Weapon (Album Version) 	Between The Buried And Me	Between The Buried And Me                         	2002	alternative metal   	179   	291     
+Warrior's Quest                 	Ensiferum           	Victory Songs                                     	1999	power metal         	179   	291     
+...and Heavens Cried Blood      	Swallow The Sun     	New Moon                                          	2009	sympho black metal  	71    	377     
+Rock On The Radio               	Firehouse           	Firehouse                                         	1990	glam metal          	169   	285     
+Gravedom                        	Goatwhore           	Eclipse of Ages Into Black                        	2000	black metal         	113   	205     
+Heaven's Hung In Black (Reprise)	W.A.S.P.            	Dominator                                         	2007	heavy metal         	161   	193     
+The Lost Name of God            	Amorphis            	Karelian Isthmus                                  	1992	progressive metal   	122   	332     
+Crushing Belial                 	Shadows Fall        	Of One Blood                                      	2000	power metal         	194   	325     
+Assassin                        	Floor               	Below & Beyond                                    	2002	stoner metal        	156   	117     
+Gut Rot                         	Fudge Tunnel        	In A Word                                         	1991	sludge metal        	80    	235     
+Price I Pay                     	Jane's Addiction    	Strays                                            	2003	alternative metal   	138   	327     
+Perfection Design               	Amoral              	Show Your Colors                                  	2009	death metal         	139   	238     
+Gullveig                        	Black Messiah       	First War Of The World                            	2009	viking metal        	124   	488     
+Piranha                         	Bumblefoot          	Abnormal                                          	2008	alternative metal   	98    	200     
+Ignis                           	Floor               	Its Not The Same                                 	2009	stoner metal        	144   	144     
+Down In The Jungle              	Monster Magnet      	God Says No                                       	2000	stoner metal        	89    	289     
+The Poet And The Pendulum       	Nightwish           	Dark Passion Play                                 	2007	sympho black metal  	96    	834     
+Beast In the Broch              	The Lord Weird Slough Feg	Down Among the Deadmen                            	2000	folk metal          	93    	106     
+Problem Solver                  	Valient Thorr       	Legend Of The World                               	2006	heavy metal         	91    	200     
+Ability To Create A War         	A Skylit Drive      	She Watched The Sky                               	2007	progressive metal   	139   	88      
+Here The Sun Never Shines       	The Funeral Pyre    	The Nature of Betrayal                            	2006	blackened death metal	227   	271     
+Spanish Fly                     	Fudge Tunnel        	Hate Songs in E Minor                             	1991	sludge metal        	140   	325     
+Incide                          	Dark Fortress       	Seance                                            	2006	sympho black metal  	152   	320     
+Unholy Outburst #3              	Ramesses            	The Tomb                                          	2005	doom metal          	219   	608     
+Sympozium                       	Dimmu Borgir        	Puritanical Euphoric Misanthropia                 	2001	black metal         	186   	313     
+Afraid                          	Moetley Crue        	Motley Crue / Rock Legends                        	1997	heavy metal         	124   	248     
+Get It For Free                 	Moetley Crue        	Dr Feelgood Deluxe Edition                        	1999	heavy metal         	127   	254     
+Pushing Me Away (Album Version) 	Linkin Park         	Hybrid Theory                                     	2000	rap metal           	103   	190     
+Wild Side                       	Moetley Crue        	Music To Crash Your Car To                        	1987	heavy metal         	115   	248     
+All I Ask For (Album Version)   	Ill Nino            	One Nation Underground                            	2005	alternative metal   	91    	219     
+Armageddon's Raid               	Belphegor           	Bondage Goat Zombie                               	2008	black metal         	116   	308     
+Hey Daddy                       	Korn                	Issues                                            	1999	rap metal           	94    	224     
+Locomotive (Complicity)         	Guns N' Roses       	Use Your Illusion II                              	1991	heavy metal         	118   	524     
+Programmed to Consume           	Abysmal Dawn        	Programmed to Consume                             	2008	blackened death metal	126   	261     
+Bury Your Head (Acoustic)       	Saosin              	Saosin EP                                         	2005	alternative metal   	125   	254     
+Breathless                      	Lifer               	Lifer                                             	2001	nu metal            	98    	286     
+The Czar: Usurper/Escape/Martyr/Spiral (Album Version)	Mastodon            	Crack The Skye                                    	2009	alternative metal   	118   	654     
+Kill Miss America (Album Version)	Murderdolls         	Beyond The Valley Of The Murderdolls              	2002	heavy metal         	195   	147     
+Party In The Stomach (LP Version)	Jim Breuer          	Smoke 'N' Breu                                    	2002	progressive metal   	83    	478     
+A Part Of Me                    	40 Grit             	Nothing To Remember                               	2003	nu metal            	148   	250     
+Disease                         	Dokken              	Lightning Strikes Again                           	2008	heavy metal         	89    	210     
+Over And Out [Album Version]    	Britny Fox          	Bite Down Hard                                    	1991	glam metal          	149   	285     
+Autumn's Ablaze (Live)          	Primordial          	A Journey's End                                   	1998	folk metal          	186   	484     
+(Do)Minion                      	Eluveitie           	Everything Remains (As It Never Was)              	2010	death metal         	110   	307     
+Voyage to eternal Life          	Astarte             	Doomed Dark Years                                 	1998	black metal         	128   	568     
+Ever Be                         	Korn                	Untitled                                          	2007	rap metal           	160   	288     
+Freak                           	Stephen Pearcy      	Anthology 1977-2007                               	2002	glam metal          	130   	216     
+I'm On To You                   	Hurricane           	Over The Edge                                     	1988	glam metal          	110   	236     
+Intro                           	40 Grit             	Nothing To Remember                               	2003	nu metal            	186   	75      
+Within My Blood                 	Skeletonwitch       	Beyond the Permafrost                             	2004	speed metal         	206   	252     
+Towards Eternity                	Old Man's Child     	Ill-natured Spiritual Invasion                    	1998	sympho black metal  	95    	317     
+Proud                           	Korn                	I KNOW WHAT YOU DID LAST SUMMER THE ALBUM         	1996	rap metal           	80    	197     
+Red                             	Zebra               	Strictly The Best Vol. 23                         	1999	heavy metal         	90    	205     
+What Should Be Done             	Uriah Heep          	Look At Yourself                                  	1971	heavy metal         	143   	252     
+He Who Breeds Pestilence        	Behemoth            	Evangelion                                        	2009	black metal         	129   	341     
+Kettle Black                    	BLEED THE SKY       	Murder The Dance                                  	2008	groove metal        	116   	202     
+From Afar (Album Version)       	Van Halen           	Van Halen III                                     	1998	heavy metal         	87    	324     
+Frei zu sein                    	In Extremo          	Frei zu sein                                      	2008	heavy metal         	170   	186     
+Bystander (Album Version)       	unloco              	Healing                                           	2001	alternative metal   	145   	362     
+Trows Kind                      	Elvenking           	The Winter Wake                                   	2006	folk metal          	200   	357     
+Shogun [with fade_ for special edition]	Trivium             	Shogun                                            	2008	alternative metal   	140   	678     
+Kill Me With Your Heart         	Fastway             	Waiting For The Roar                              	1986	heavy metal         	133   	302     
+Ad Te Clamamus Exsvles Mortva Liberi	Enthroned           	Pentagrammaton                                    	2010	black metal         	90    	89      
+The Vitalized Shell             	Enthroned           	Pentagrammaton                                    	2010	black metal         	135   	240     
+Escapist                        	Nightwish           	Made In Hong Kong (And In Various Other Places)   	2007	sympho black metal  	143   	301     
+Psychopath                      	Lizzy Borden        	The Murderess Metal Road Show                     	1985	heavy metal         	145   	234     
+Vollmond                        	In Extremo          	Am goldenen Rhein                                 	2000	heavy metal         	110   	297     
+Bitch Is Back                   	L.A. Guns           	A Nite On The Strip - Live                        	1988	heavy metal         	102   	201     
+Walkin' Away                    	Hanoi Rocks         	Street Poetry                                     	2007	heavy metal         	102   	236     
+The Sukkubus Lustrate           	Belphegor           	Bondage Goat Zombie                               	2008	black metal         	120   	178     
+4 Words (To Choke Upon)         	Bullet For My Valentine	The Poison                                        	2005	alternative metal   	185   	223     
+Spent                           	Darwin's Waiting Room	Orphan                                            	2001	nu metal            	104   	204     
+Savin' Me                       	Nickelback          	NOW (That's What I Call Music) 22                 	2005	alternative metal   	164   	217     
+Haughtiness And Puerile Dreams  	Autumnblaze         	Perdition Diaries                                 	2009	doom metal          	159   	277     
+Warning                         	Incubus             	Live in Japan 2004                                	2001	funk metal          	161   	291     
+The Cube (Live)                 	S.U.P               	To Live Alone                                     	2001	doom metal          	137   	384     
+Ur Sjalslig Doed                	Manegarm            	Vargstenen                                        	2007	viking metal        	147   	264     
+Life Deprived                   	Old Man's Child     	In Defiance Of Existence                          	2003	sympho black metal  	164   	288     
+Within (Album Version)          	A Perfect Murder    	War Of Aggression                                 	2007	groove metal        	146   	202     
+Given Up (Album Version)        	Linkin Park         	Minutes To Midnight                               	2007	rap metal           	100   	189     
+Megalodon                       	Mastodon            	Leviathan                                         	2004	alternative metal   	145   	262     
+Foam Born (A) The Backtrack (Album Version)	Between The Buried And Me	Colors                                            	2007	alternative metal   	120   	133     
+Summer Dying Fast               	Cradle Of Filth     	Bitter Suites to Succubi                          	1994	sympho black metal  	193   	321     
+(Wake Up) Time to Die           	Lizzy Borden        	The Murderess Metal Road Show                     	1985	heavy metal         	107   	371     
+The Silver Gate                 	Dark Fortress       	Eidolon                                           	2008	sympho black metal  	116   	409     
+No Answer (Outro)               	Lollipop Lust Kill  	My So Called Knife                                	2002	industrial metal    	126   	211     
+Risen From Within               	Astarte             	Rise From Within                                  	2000	black metal         	161   	173     
+Follow You Home (Album Version) 	Nickelback          	All The Right Reasons                             	2005	alternative metal   	140   	260     
+Heather                         	Floor               	Riddim Of Silence                                 	2009	stoner metal        	160   	211     
+Infernal Calling                	Satan's Host        	Satanic Grimoire                                  	2006	heavy metal         	136   	412     
+Doomed To Walk The Earth        	Swallow The Sun     	Hope                                              	2007	sympho black metal  	165   	509     
+Kuolema Tekee Taiteilijan       	Nightwish           	Once                                              	2004	sympho black metal  	139   	238     
+Metal Militia                   	Metallica           	Kill 'Em All                                      	1982	speed metal         	88    	311     
+The Last Round                  	Amoral              	Wound Creations                                   	2004	death metal         	141   	520     
+Sin                             	Nine Inch Nails     	Pretty Hate Machine                               	1989	industrial metal    	85    	242     
+A Fiery Stride (Ltd. Edition Bonus)	Elvenking           	Wyrd                                              	2004	folk metal          	165   	299     
+The Benevolent Path             	Vulture Industries  	The Dystopia Journals                             	2007	avantgarde metal    	100   	379     
+What You Made Me (Ugli)         	Ghost Machine       	Ghost Machine                                     	2005	alternative metal   	160   	201     
+Hello Space Boy                 	Behemoth            	Thelema 6                                         	2000	black metal         	156   	209     
+Control It (Album Version)      	Static-X            	Shadow Zone                                       	2003	industrial metal    	144   	185     
+Love You to Pieces              	Lizzy Borden        	Love You To Pieces                                	1985	heavy metal         	90    	232     
+The End Of The Line             	Metallica           	Broken_ Beat & Scarred                            	2008	speed metal         	111   	472     
+No Sympathy For Fools           	Behemoth            	Zos Kia Cultus                                    	2002	black metal         	118   	229     
+Ghost Town Rituals (Album Version)	Nights Like These   	The Faithless                                     	2006	doom metal          	124   	305     
+I Am                            	Devanic             	Mask Industries                                   	2006	melodic death metal 	87    	336     
+Sahti Waari                     	Turisas             	Battle Metal                                      	2004	viking metal        	160   	146     
+The Healer                      	Death SS            	The 7th Seal                                      	2006	heavy metal         	102   	258     
+Forever Consumed Oblivion       	Goatwhore           	A Haunting Curse                                  	2006	black metal         	110   	225     
+The Burning Season (Live)       	Primordial          	A Journey's End                                   	1998	folk metal          	118   	508     
+Generation Aliens               	Lizzy Borden        	Menace To Society                                 	1986	heavy metal         	145   	268     
+Abstracted                      	Scar Symmetry       	Pitch Black Progress                              	2006	death metal         	97    	204     
+This Lullaby                    	Queens Of The Stone Age	Lullabies To Paralyze                             	2005	stoner metal        	159   	82      
+Schmerzensschreie               	ColdWorld           	MelancholieA2                                     	2008	black metal         	134   	344     
+Oblivious Darkness              	Astarte             	Quod Superius Sicut Inferius                      	2002	black metal         	129   	515     
+Medicine                        	Bobaflex            	Apologize For Nothing                             	2005	rap metal           	104   	151     
+Grad                            	Baroness            	The Red Album                                     	2007	sludge metal        	98    	354     
+Babylon                         	Judas Iscariot      	The Cold Earth Slept Below                        	1995	black metal         	135   	393     
+Bring Out Your Dead             	Cadacross           	Corona Borealis                                   	2002	folk metal          	92    	217     
+Catcher In The Rye              	Guns N' Roses       	Chinese Democracy                                 	2008	heavy metal         	85    	352     
+Baltech's Lament                	The Lord Weird Slough Feg	Traveller                                         	2003	folk metal          	97    	252     
+Transmission (Album Version)    	Static-X            	Shadow Zone                                       	2003	industrial metal    	85    	98      
+Master_ Faster_ Sweet Desaster  	Nightfall           	Diva Futura                                       	1999	doom metal          	101   	207     
+Witch Weed (Live)               	Bongzilla           	Apogee                                            	1999	stoner metal        	95    	397     
+Deviate From The Form           	Scar Symmetry       	Pitch Black Progress                              	2006	death metal         	120   	326     
+Some Lie For Love               	L.A. Guns           	Hollywood Vampires                                	1992	heavy metal         	133   	215     
+No Comprimise_ No Regrets       	Hanoi Rocks         	Another Hostile Takeover                          	2005	heavy metal         	126   	240     
+Lappi Pt IV Etiainen            	Nightwish           	Angels Fall First                                 	1997	sympho black metal  	131   	153     
+Ormhaxan                        	Finntroll           	Ur Jordens Djup                                   	2007	heavy metal         	180   	278     
+Chant For Eschaton 2000         	Behemoth            	Satanica                                          	1999	black metal         	156   	321     
+Mental Beat                     	Hanoi Rocks         	Back to Mystery City                              	1983	heavy metal         	135   	304     
+Upon The Shores [Explicit]      	Trivium             	Shogun                                            	2008	alternative metal   	100   	321     
+Soldiers Of DoomsdayA           	Winds Of Plague     	The Great Stone War                               	2009	death metal         	140   	246     
+Basking Under a Blacksun Dawning	Morgion             	Morgion                                           	1997	sludge metal        	112   	341     
+Memorabilia                     	Nine Inch Nails     	The Downward Spiral - Deluxe Edition              	1994	industrial metal    	133   	441     
+Let Thy Ale Swing               	Mithotyn            	In The Sign of the Raven                          	1998	viking metal        	179   	58      
+Reckoning (Album Version)       	unloco              	Healing                                           	2001	alternative metal   	155   	205     
+Can't Happen Here               	Rainbow             	The Best Of Rainbow                               	1981	heavy metal         	155   	299     
+Patience                        	Guns N' Roses       	Live Era '87-'93                                  	1988	heavy metal         	122   	402     
+Still I'm Sad                   	Rainbow             	On Stage                                          	1975	heavy metal         	162   	663     
+Obvious ( LP Version )          	Jane's Addiction    	Ritual De Lo Habitual                             	1990	alternative metal   	92    	355     
+Posters                         	Five Fingers of Funk	Slap Me Five                                      	1995	funk metal          	96    	259     
+In Hell (Album Version)         	A Perfect Murder    	War Of Aggression                                 	2007	groove metal        	239   	229     
+Wish (Album Version)            	Beautiful Creatures 	Beautiful Creatures                               	2001	alternative metal   	151   	263     
+Cosmic Forge (LP Version)       	Daath               	The Hinderers                                     	2006	technical death metal	123   	267     
+As The Sleeper Awakes           	Soilwork            	Sworn To A Great Divide                           	2007	death metal         	113   	258     
+Champagne & Reefer              	Bongzilla           	Amerijuanican                                     	2005	stoner metal        	97    	286     
+Frei zu sein                    	In Extremo          	Sangerkrieg                                       	2008	heavy metal         	146   	260     
+Compulsory Resurrection         	Abysmal Dawn        	Programmed to Consume                             	2008	blackened death metal	125   	250     
+Streamline                      	System of a Down    	Steal This Album!                                 	2001	alternative metal   	130   	217     
+There Will Be Blood Tonight     	Lizzy Borden        	Deal With The Devil                               	2000	heavy metal         	115   	235     
+The Deceived                    	Trivium             	Ember To Inferno                                  	2004	alternative metal   	105   	360     
+Friday Night                    	Sex Machine ft. Shena	Friday Night                                      	2006	industrial metal    	127   	418     
+And I Hear You Call             	Amorphis            	My Kantele                                        	1997	progressive metal   	131   	280     
+Spin                            	Scarlet's Remains   	The Palest Grey                                   	2007	gothic metal        	115   	198     
+Cunoasterea Tacuta              	Negura Bunget       	OM                                                	2006	black metal         	130   	431     
+Tired                           	Moonspell           	The Butterfly Effect                              	1999	sympho black metal  	122   	323     
+Many Are We                     	Keep Of Kalessin    	Armada                                            	2006	black metal         	110   	292     
+Into Battle                     	Ensiferum           	Iron                                              	2004	power metal         	105   	352     
+From The Blind (LP Version)     	Daath               	The Hinderers                                     	2006	technical death metal	97    	230     
+Ascendant                       	Keep Of Kalessin    	Kolossus                                          	2008	black metal         	229   	270     
+4tx.31b                         	S.U.P               	The Cube 1998                                     	1993	doom metal          	154   	274     
+Absolute Horizon                	Byzantine           	Oblivion Beckons                                  	2008	groove metal        	198   	300     
+Don't Call Me Andy              	Andrew W.K.         	Close Calls With Brick Walls / Mother of Mankind  	2006	alternative metal   	120   	165     
+House Of Pain                   	Van Halen           	Jump / House Of Pain [Digital 45]                 	1983	heavy metal         	200   	199     
+Sacred                          	Moonspell           	Second Skin                                       	1997	sympho black metal  	120   	313     
+Beauty And The Beast            	Nightwish           	Angels Fall First                                 	1997	sympho black metal  	78    	382     
+Don't Treat Me Bad              	Firehouse           	Good Acoustics                                    	1990	glam metal          	109   	258     
+Ukkosenjumalan poika            	Moonsorrow          	Kivenkantaja                                      	2001	viking metal        	124   	356     
+Let It Flow (Feat. Gauran-T and Freaky Frederali)	Five Fingers of Funk	About Time                                        	1998	funk metal          	111   	177     
+Good Enough                     	Evanescence         	The Open Door                                     	2006	alternative metal   	91    	331     
+Slip Out The Back (Album Version)	Fort Minor (Featuring Mr. Hahn)	The Rising Tied                                   	2005	rap metal           	90    	236     
+You've Never Been Right - (Live In Boston_ MA 2008)	Melvins             	Pick Your Battles                                 	2009	sludge metal        	115   	165     
+Journey's End                   	Primordial          	All Empires Fall                                  	1998	folk metal          	124   	425     
+Your Touch Versus Death         	Every Time I Die    	The Burial Plot Bidding War                       	2000	alternative metal   	187   	215     
+City Of Screaming Statues       	At The Gates        	Gardens Of Grief                                  	1991	death metal         	171   	286     
+Left For Dead (Album Version)   	Chimaira            	Chimaira                                          	2005	groove metal        	93    	342     
+The Sweetest Curse              	Baroness            	Blue Record                                       	2009	sludge metal        	176   	270     
+A Crow Left Of The Murder       	Incubus             	Live in Japan 2004                                	2004	funk metal          	88    	227     
+Sweet Child O' Mine             	Guns N' Roses       	Live Era '87-'93                                  	1987	heavy metal         	134   	445     
+Grottans Barn                   	Finntroll           	Nattfoedd                                         	2004	heavy metal         	150   	276     
+Mama Kin                        	Guns N' Roses       	Lies / Appetite For Destruction                   	1986	heavy metal         	156   	237     
+Alma Mater                      	Moonspell           	Wolfheart (re-issue + Bonus Tracks)               	1995	sympho black metal  	117   	318     
+Boring                          	Lifer               	Lifer                                             	2001	nu metal            	104   	228     
+Above Lucium (LP Version)       	Daath               	The Hinderers                                     	2006	technical death metal	150   	248     
+Cosmonaut                       	Wolfmother          	Cosmic Egg                                        	2009	stoner metal        	136   	288     
+Metal                           	Nine Inch Nails     	Things Falling Apart                              	2000	industrial metal    	63    	426     
+Catharsis Of A Heretic          	The Ocean           	Heliocentric                                      	2010	sludge metal        	139   	128     
+Rainbow Eyes                    	Rainbow             	Catch The Rainbow: The Anthology                  	1978	heavy metal         	135   	454     
+After One Quarter Of A Revolution	Every Time I Die    	New Junk Aesthetic                                	2009	alternative metal   	114   	124     
+Kick Out The Jams               	Rage Against The Machine	Live at the Grand Olympic Auditorium              	2000	rap metal           	140   	201     
+La Matanza                      	Grace Gale          	Stronger_ Faster_ Science                         	2008	alternative metal   	155   	247     
+Grial II                        	TYR                 	TyR                                               	2001	viking metal        	149   	293     
+Suffocating Under Words Of Sorrow (What Can I Do)	Bullet For My Valentine	The Poison                                        	2005	alternative metal   	188   	215     
+Broderskapets ring              	Dimmu Borgir        	Stormblast 2005                                   	1996	black metal         	90    	331     
+Here And Beyond                 	Behemoth            	Zos Kia Cultus                                    	2002	black metal         	114   	206     
+Signapur                        	In Extremo          	Mein rasend Herz                                  	2005	heavy metal         	114   	233     
+Dimension                       	Wolfmother          	Dane Cook's Tourgasm Soundtrack                   	2004	stoner metal        	141   	260     
+Our Darkest Days                	Eighteen Visions    	Eighteen Visions                                  	2006	alternative metal   	131   	172     
+Here I Am King                  	Primordial          	Imrama                                            	1995	folk metal          	87    	264     
+When The Levee Breaks           	W.A.S.P.            	The Crimson Idol                                  	1992	heavy metal         	144   	426     
+Malice                          	Behemoth            	Thelema 6                                         	2000	black metal         	126   	146     
+Slaves & Bulldozers             	Soundgarden         	Badmotorfinger                                    	1991	alternative metal   	131   	415     
+The Chosen Legacy               	Dimmu Borgir        	In Sorte Diaboli                                  	2007	black metal         	150   	259     
+Origins And Endings             	Winds Of Plague     	Decimate The Weak                                 	2008	death metal         	126   	270     
+White Feather                   	Wolfmother          	White Feather                                     	2009	stoner metal        	110   	316     
+Saturday Night's Alright (For Fighting)	Nickelback featuring Kid Rock	Charlie's Angels: Full Throttle (Music From The Motion Picture)	2003	alternative metal   	156   	223     
+Prequel To The Sequel (Album Version)	Between The Buried And Me	Colors                                            	2007	alternative metal   	132   	516     
+Kickstart My Heart (Album Version)	Between The Buried And Me	The Anatomy Of                                    	2006	alternative metal   	89    	295     
+Right Now                       	Korn                	Live & Rare                                       	2003	rap metal           	210   	185     
+Rock America                    	Danger Danger       	Danger Danger                                     	1989	glam metal          	164   	292     
+I Never Came                    	Queens Of The Stone Age	Lullabies To Paralyze                             	2005	stoner metal        	115   	288     
+Machine Gun Majesty [Live] (Album Version)	Soilwork            	The chainheart machine                            	2000	death metal         	93    	323     
+Harboring An Apparition         	Mouth Of The Architect	111                                               	2006	doom metal          	124   	475     
+Hero In A Dream                 	Ensiferum           	Ensiferum                                         	1999	power metal         	200   	218     
+What Drives The Weak            	Shadows Fall        	The War Within                                    	2004	power metal         	84    	283     
+Take Your Fingers From My Hair  (LP Version)	Zebra               	Zebra                                             	1983	heavy metal         	138   	441     
+Feel So Stupid (Table 9)        	Darwin's Waiting Room	Orphan                                            	2001	nu metal            	101   	197     
+Genuine                         	Five Fingers of Funk	About Time                                        	1998	funk metal          	0     	1400    
+The Wreckage Intro (Album Version)	Throw The Fight     	In Pursuit of Tomorrow                            	2008	alternative metal   	98    	23      
+Crawling (Album Version)        	Linkin Park         	Hybrid Theory                                     	2000	rap metal           	105   	208     
+Zanzibar                        	Lizzy Borden        	Deal With The Devil                               	2000	heavy metal         	186   	386     
+Primordial Breath               	Eluveitie           	Slania                                            	2008	death metal         	94    	259     
+Long Live The Party             	Andrew W.K.         	The Wolf                                          	2003	alternative metal   	191   	240     
+Death Of Neira                  	Nightfall           	I Am Jesus                                        	2003	doom metal          	121   	272     
+No Ordinary Love (Remastered LP Version)	Deftones            	B-Sides & Rarities                                	2005	rap metal           	166   	334     
+"Dirty Movies"" (Album Version)"	Van Halen           	Fair Warning                                      	1981	heavy metal         	184   	248     
+We Will Rock You                	Nickelback          	Photograph [Commercial Single]                    	2005	alternative metal   	161   	119     
+The Three-Dimensional Shadow    	Scar Symmetry       	Holographic Universe                              	2008	death metal         	110   	237     
+Nordfjorloftet                  	YGGDRASIL           	Herrelaus                                         	1998	viking metal        	132   	190     
+In the Underworld               	Skyforger           	Kurbads                                           	2010	viking metal        	100   	252     
+Survivalism                     	Nine Inch Nails     	Survivalism                                       	2007	industrial metal    	86    	256     
+Sky Inferno                     	Goatwhore           	Funeral Dirge for the Rotting Sun                 	2003	black metal         	107   	221     
+Diamond Eyes (Album Version)    	Deftones            	Diamond Eyes                                      	2010	rap metal           	153   	188     
+Back From The Garden (Live)     	S.U.P               	To Live Alone                                     	2001	doom metal          	147   	320     
+666lb. Bongsession              	Bongzilla           	Gateway                                           	2002	stoner metal        	89    	475     
+Turn The Heat Up                	Bobaflex            	Apologize For Nothing                             	2005	rap metal           	93    	147     
+Shadows That Move               	Mastodon            	Call of the Mastodon                              	2001	alternative metal   	89    	233     
+Can You Dance With Me?          	Andrew W.K.         	Close Calls With Brick Walls / Mother of Mankind  	2006	alternative metal   	161   	127     
+The Frail                       	Nine Inch Nails     	Things Falling Apart                              	1999	industrial metal    	130   	168     
+Evenfall                        	Dark Fortress       	Ylem                                              	2010	sympho black metal  	127   	336     
+The Legend of Yellow Boobie     	Year of Desolation  	Your Blood_ My Vendetta                           	2005	melodic death metal 	223   	337     
+Smile                           	Heavenly            	Le Jardin De Heavenly                             	1992	power metal         	69    	234     
+Black Tiger                     	Y&T                 	Open Fire                                         	1982	heavy metal         	170   	275     
+Wanderlust                      	Baroness            	The Red Album                                     	2007	sludge metal        	162   	269     
+As Mist Lay Silent Beneath      	Keep Of Kalessin    	Agnen: A Journey Through The Dark                 	1999	black metal         	127   	340     
+Love Dump (Clean Album Version) 	Static-X            	Wisconsin Death Trip                              	1999	industrial metal    	130   	259     
+On Misty Pathways               	Mithotyn            	King of the Distant Forest                        	1998	viking metal        	88    	313     
+You're Crazy                    	Guns N' Roses       	Live Era '87-'93                                  	1987	heavy metal         	167   	284     
+Daydreaming the Color of Blood  	Soilent Green       	A Deleted Symphony for the Beaten Down            	2001	sludge metal        	100   	180     
+Vargbrodern Talar               	Manegarm            	Vargstenen                                        	2007	viking metal        	163   	92      
+Standing In The Shower... Thinking ( LP Version )	Jane's Addiction    	Nothing's Shocking                                	1988	alternative metal   	223   	185     
+Reason                          	Novembre            	Materia                                           	2006	doom metal          	113   	313     
+Life's Blood                    	Eighteen Visions    	Best Of                                           	1997	alternative metal   	109   	171     
+Her Golden Robe In Silence Veiled	Autumnblaze         	DammerElbenTragoedie                              	1999	doom metal          	119   	286     
+Ain't No Right ( LP Version )   	Jane's Addiction    	Ritual De Lo Habitual                             	1990	alternative metal   	139   	214     
+The Fundamental Alienation      	Dimmu Borgir        	In Sorte Diaboli (Deluxe)                         	2007	black metal         	112   	317     
+CNN War Theme                   	Monster Magnet      	Monolithic baby!                                  	2004	stoner metal        	146   	217     
+Before The uns Came             	Behemoth            	Demigod                                           	2004	black metal         	85    	178     
+Depressionista                  	Every Time I Die    	The Big Dirty                                     	2007	alternative metal   	95    	148     
+Black Celebration               	Monster Magnet      	For The Masses                                    	1998	stoner metal        	61    	260     
+Stone a Pig                     	Bongzilla           	Live From the Relae Contamination Festival        	2002	stoner metal        	102   	422     
+L.S.M.                          	Year of Desolation  	Your Blood_ My Vendetta                           	2005	melodic death metal 	98    	259     
+Triesteitaliana                 	Novembre            	The Blue                                          	2007	doom metal          	124   	295     
+Geek USA (Album Version)        	Between The Buried And Me	The Anatomy Of                                    	2006	alternative metal   	126   	325     
+Nude With Boots                 	Melvins             	Nude With Boots                                   	2008	sludge metal        	113   	217     
+War?                            	System of a Down    	System Of A Down                                  	1996	alternative metal   	196   	160     
+Poison Lips                     	Lord Sterling       	Today's Song For Tomorrow                         	2004	stoner metal        	141   	315     
+End Of The Age                  	Becoming The Archetype	Dichotomy                                         	2008	christian metal     	85    	389     
+All For Nothing                 	Since The Flood     	No Compromise                                     	2007	hardcore metal      	189   	117     
+Ett Norrskensdad                	Finntroll           	Nifelvind                                         	2010	heavy metal         	95    	214     
+The Ocean (Live Version)        	Zebra               	Zebra Live                                        	1990	heavy metal         	120   	299     
+Crimson Wave                    	Amorphis            	Am Universum                                      	2001	progressive metal   	108   	285     
+The Illusionist                 	Scar Symmetry       	Nuclear Blast Showdown 2006                       	2006	death metal         	150   	271     
+Talk Of The Town                	Firehouse           	Hold Your Fire                                    	1992	glam metal          	119   	278     
+Lotion (LP Version)             	Deftones            	Around The Fur                                    	1997	rap metal           	102   	237     
+The Flame                       	Chimaira            	Resurrection                                      	2007	groove metal        	150   	323     
+Ex Nihilo                       	Becoming The Archetype	Terminate Damnation                               	2005	christian metal     	198   	308     
+The Spinward Marches            	The Lord Weird Slough Feg	Traveller                                         	2003	folk metal          	125   	82      
+Guardian Angel                  	Since The Flood     	No Compromise                                     	2007	hardcore metal      	174   	194     
+Into The Mouth Of Hell We March [Explicit]	Trivium             	Shogun                                            	2008	alternative metal   	141   	352     
+Left To Starve                  	Eyehategod          	10 Years Of Abuse And Still Broke                 	1992	doom metal          	97    	247     
+If Today Was Your Last Day (Album Version)	Nickelback          	Dark Horse                                        	2008	alternative metal   	89    	248     
+The Darker Side                 	Lizzy Borden        	Appointment With Death                            	2007	heavy metal         	115   	379     
+Puritania                       	Dimmu Borgir        	Alive in Torment                                  	2001	black metal         	83    	186     
+Wake The Sleeper                	Uriah Heep          	Wake The Sleeper                                  	2008	heavy metal         	127   	212     
+Night Terrors (Album Version)   	Static-X            	Start A War                                       	2005	industrial metal    	120   	189     
+Sleepwalker                     	Nightwish           	Wishmaster                                        	2000	sympho black metal  	78    	175     
+Everybody's Gonna Be Happy      	Queens Of The Stone Age	Songs For The Deaf                                	2002	stoner metal        	88    	155     
+Al Doilea Om                    	Negura Bunget       	OM                                                	2006	black metal         	127   	123     
+Monkey Junction                 	Weedeater           	And Justice for Y'all                             	2001	stoner metal        	142   	269     
+Master Of Disharmony            	Dimmu Borgir        	Death ... Is just the beginning Vol.4             	1996	black metal         	140   	282     
+Merry-Go-Round                  	Moetley Crue        	Too Fast For Love                                 	1981	heavy metal         	121   	201     
+Blank Eye Stare                 	Martriden           	Martriden                                         	2006	blackened death metal	83    	355     
+Just A Phase                    	Incubus             	Live in Malaysia 2004                             	2001	funk metal          	107   	353     
+
+Enter 1 to search on year, 2 to search on title, 3 to search on artist, 4 to search on genre, and 0 to stop: 4
+
+You chose to search by genre. Please enter the name of the genre you would like to search for (lowercase): Pop
+You are searching for songs tagged with Pop.
+No entries match your query.
+
+Enter 1 to search on year, 2 to search on title, 3 to search on artist, 4 to search on genre, and 0 to stop: 3 5
+
+Invalid entry. Please try again.
+==234973== 
+==234973== FILE DESCRIPTORS: 4 open (3 std) at exit.
+==234973== Open file descriptor 3: musicsampleCSV.csv
+==234973==    at 0x495FF0B: open (in /usr/lib64/libc.so.6)
+==234973==    by 0x48E4A85: _IO_file_open (in /usr/lib64/libc.so.6)
+==234973==    by 0x48E4C5A: _IO_file_fopen@@GLIBC_2.2.5 (in /usr/lib64/libc.so.6)
+==234973==    by 0x48D892C: __fopen_internal (in /usr/lib64/libc.so.6)
+==234973==    by 0x40121C: main (in /home/qh5444a/songs/songsdb)
+==234973== 
+==234973== 
+==234973== HEAP SUMMARY:
+==234973==     in use at exit: 472 bytes in 1 blocks
+==234973==   total heap usage: 22,994 allocs, 22,993 frees, 587,200 bytes allocated
+==234973== 
+==234973== LEAK SUMMARY:
+==234973==    definitely lost: 0 bytes in 0 blocks
+==234973==    indirectly lost: 0 bytes in 0 blocks
+==234973==      possibly lost: 0 bytes in 0 blocks
+==234973==    still reachable: 472 bytes in 1 blocks
+==234973==         suppressed: 0 bytes in 0 blocks
+==234973== Rerun with --leak-check=full to see details of leaked memory
+==234973== 
+==234973== For lists of detected and suppressed errors, rerun with: -s
+==234973== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+]0;qh5444a@ip-172-31-31-14:~/songs[?2004h[qh5444a@ip-172-31-31-14 songs]$ valgrind --track-fds=yes ./songsdb 
+[?2004l==235068== Memcheck, a memory error detector
+==235068== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==235068== Using Valgrind-3.19.0 and LibVEX; rerun with -h for copyright info
+==235068== Command: ./songsdb
+==235068== 
+Read in 4598 songs.
+
+Longest Song: 1598
+Shortest Song: 1
+Oldest Song: 1926
+Newest Song: 2010
+
+Enter 1 to search on year, 2 to search on title, 3 to search on artist, 4 to search on genre, and 0 to stop: 3
+
+You chose to search by artist. Please enter the name of the artist you would like to search for: Beetle    atle
+You are searching for artists named Beatle.
+
+Title                           	Artist              	Album                                             	Year	Tags                	Tempo 	Duration
+-----                           	------              	-----                                             	----	----                	----- 	--------
+Ain't She Sweet                 	The Beatles / Tony Sheridan	Total 60s                                         	1964	merseybeat          	159   	130     
+
+Enter 1 to search on year, 2 to search on title, 3 to search on artist, 4 to search on genre, and 0 to stop: 0
+
+Goodbye!
+==235068== 
+==235068== FILE DESCRIPTORS: 4 open (3 std) at exit.
+==235068== Open file descriptor 3: musicsampleCSV.csv
+==235068==    at 0x495FF0B: open (in /usr/lib64/libc.so.6)
+==235068==    by 0x48E4A85: _IO_file_open (in /usr/lib64/libc.so.6)
+==235068==    by 0x48E4C5A: _IO_file_fopen@@GLIBC_2.2.5 (in /usr/lib64/libc.so.6)
+==235068==    by 0x48D892C: __fopen_internal (in /usr/lib64/libc.so.6)
+==235068==    by 0x40121C: main (in /home/qh5444a/songs/songsdb)
+==235068== 
+==235068== 
+==235068== HEAP SUMMARY:
+==235068==     in use at exit: 472 bytes in 1 blocks
+==235068==   total heap usage: 22,994 allocs, 22,993 frees, 587,200 bytes allocated
+==235068== 
+==235068== LEAK SUMMARY:
+==235068==    definitely lost: 0 bytes in 0 blocks
+==235068==    indirectly lost: 0 bytes in 0 blocks
+==235068==      possibly lost: 0 bytes in 0 blocks
+==235068==    still reachable: 472 bytes in 1 blocks
+==235068==         suppressed: 0 bytes in 0 blocks
+==235068== Rerun with --leak-check=full to see details of leaked memory
+==235068== 
+==235068== For lists of detected and suppressed errors, rerun with: -s
+==235068== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+]0;qh5444a@ip-172-31-31-14:~/songs[?2004h[qh5444a@ip-172-31-31-14 songs]$ ex[K[Kpwd
+[?2004l/home/qh5444a/songs
+]0;qh5444a@ip-172-31-31-14:~/songs[?2004h[qh5444a@ip-172-31-31-14 songs]$ ls
+[?2004lmusicsampleCSV.csv  [0m[01;32msongsdb[0m  songsdb.c  songsdb.h  songsdbScript.txt
+]0;qh5444a@ip-172-31-31-14:~/songs[?2004h[qh5444a@ip-172-31-31-14 songs]$ exit
+[?2004lexit
+
+Script done on 2026-12-13 14:31:35-05:00 [COMMAND_EXIT_CODE="0"]

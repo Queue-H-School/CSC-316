@@ -5,6 +5,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
+#include <stdbool.h>
 
 // type-safe MAX/MIN according to David Titarenco at https://stackoverflow.com/a/3437484
  #define MAX(a,b) \
@@ -22,6 +23,7 @@
 #define NULLINT = -1
 #define BUFFER 1024
 #define FILENAME "musicsampleminiCSV.csv"
+#define NO_RESULTS_MSG "No entries match your query.\n"
 
 #define PRINTFORMAT "%-32s\t%-20s\t%-50s\t%-4s\t%-20s\t%-6s\t%-8s\n"
 

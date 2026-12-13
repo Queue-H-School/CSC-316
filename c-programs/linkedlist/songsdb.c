@@ -27,7 +27,13 @@ int main(void) {
     printf("Newest Song: %d\n", newestSong);
 
     // start searching
-    return startSearch(head);
+    startSearch(head);
+
+    // end search
+    freeSongs(head);
+
+
+    return 0;
 }
 
 void printSong(struct Song *song)
@@ -44,6 +50,7 @@ void printSong(struct Song *song)
 
 void printHeader()
 {
+    printf("\n");
     printf(PRINTFORMAT, "Title", "Artist", "Album", "Year", "Tags", "Tempo", "Duration");
     printf(PRINTFORMAT, "-----", "------", "-----", "----", "----", "-----", "--------");
 }
@@ -66,9 +73,7 @@ struct Song *readSongs(FILE *fp)
     numSongs = 0;
 
     char line[BUFFER];
-
-    struct Song *head = malloc(sizeof(struct Song));
-    head->next = malloc(sizeof(struct Song));
+    struct Song *head = NULL;
 
     while (NULL != fgets(line, BUFFER, fp))
     {
@@ -111,7 +116,6 @@ struct Song *readSongs(FILE *fp)
         curr->year = atoi(tempstring);
 
         // add curr to head of linked list
-        curr->next = malloc(sizeof(struct Song));
         curr->next = head;
 
         // check superlative values
@@ -133,6 +137,31 @@ struct Song *readSongs(FILE *fp)
     }
 
     return head;
+}
+
+int freeSongs(struct Song *curr)
+{
+    struct Song *temp;
+
+    while (curr != NULL)
+    {
+        // save next ptr
+        temp = curr->next;
+
+        // free strings
+        free(curr->title);
+        free(curr->artist);
+        free(curr->album);
+        free(curr->tags);
+
+        // free current node
+        free(curr);
+
+        // iterate
+        curr = temp;
+    }
+
+    return 0;
 }
 
 int startSearch(struct Song *head)
@@ -168,6 +197,7 @@ int startSearch(struct Song *head)
 void searchByYear(struct Song *head)
 {
     struct Song *curr = head;
+    bool found = false;
 
     int oldestSearch;
     int newestSearch;
@@ -180,7 +210,6 @@ void searchByYear(struct Song *head)
     scanf("%d", &newestSearch);
 
     printf("You chose to search %d-%d:\n\n", oldestSearch, newestSearch);
-    printHeader();
     if (oldestSearch > newestSearch || oldestSearch < oldestSong || newestSearch > newestSong)
     {
         printf("Sorry, that date range is invalid");
@@ -192,9 +221,18 @@ void searchByYear(struct Song *head)
     {
         if (curr->year >= oldestSearch && curr->year <= newestSearch)
         {
+            if (!found)
+            {
+                printHeader();
+            }
+            found = true;
             printSong(curr);
         }
         curr = curr->next;
+    }
+    if (!found)
+    {
+        printf(NO_RESULTS_MSG);
     }
     startSearch(head);
 }
@@ -202,20 +240,30 @@ void searchByYear(struct Song *head)
 void searchByArtist(struct Song *head)
 {
     struct Song *curr = head;
-    char searchArtist[BUFFER];
+    char query[BUFFER];
+    bool found = false;
 
     printf("\nYou chose to search by artist. Please enter the name of the artist you would like to search for: ");
-    scanf("\n%[^\n]s", searchArtist);
-    printf("%s\n", searchArtist);
+    scanf("\n%[^\n]s", query);
+    printf("You are searching for artists named %s.\n", query);
 
     // start search
     while (curr != NULL)
     {
-        if (strstr(curr->artist, searchArtist) != NULL)
+        if (strstr(curr->artist, query) != NULL)
         {
+            if (!found)
+            {
+                printHeader();
+            }
+            found = true;
             printSong(curr);
         }
         curr = curr->next;
+    }
+    if (!found)
+    {
+        printf(NO_RESULTS_MSG);
     }
     startSearch(head);
 }
@@ -223,20 +271,30 @@ void searchByArtist(struct Song *head)
 void searchByTitle(struct Song *head)
 {
     struct Song *curr = head;
-    char searchTitle[BUFFER];
+    char query[BUFFER];
+    bool found = false;
 
     printf("\nYou chose to search by title. Please enter the name of the song you would like to search for: ");
-    scanf("\n%[^\n]s", searchTitle);
-    printf("%s\n", searchTitle);
+    scanf("\n%[^\n]s", query);
+    printf("You are searching for songs titled %s.\n", query);
 
     // start search
     while (curr != NULL)
     {
-        if (strstr(curr->title, searchTitle) != NULL)
+        if (strstr(curr->title, query) != NULL)
         {
+            if (!found)
+            {
+                printHeader();
+            }
+            found = true;
             printSong(curr);
         }
         curr = curr->next;
+    }
+    if (!found)
+    {
+        printf(NO_RESULTS_MSG);
     }
     startSearch(head);
 }
@@ -244,20 +302,31 @@ void searchByTitle(struct Song *head)
 void searchByGenre(struct Song *head)
 {
     struct Song *curr = head;
-    char searchGenre[BUFFER];
+    char query[BUFFER];
+    int found = false;
 
-    printf("\nYou chose to search by genre. Please enter the name of the genre you would like to search for: ");
-    scanf("\n%[^\n]s", searchGenre);
-    printf("%s\n", searchGenre);
+    printf("\nYou chose to search by genre. Please enter the name of the genre you would like to search for (lowercase): ");
+    scanf("\n%[^\n]s", query);
+    printf("You are searching for songs tagged with %s.\n", query);
 
     // start search
     while (curr != NULL)
     {
-        if (strstr(curr->tags, searchGenre) != NULL)
+        if (strstr(curr->tags, query) != NULL)
         {
+            if (!found)
+            {
+                printHeader();
+            }
+            found = true;
             printSong(curr);
         }
         curr = curr->next;
+    }
+
+    if (!found)
+    {
+        printf(NO_RESULTS_MSG);
     }
     startSearch(head);
 }
