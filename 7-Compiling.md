@@ -40,10 +40,6 @@ flowchart
 \- cannot point to a macro  
 \- can be difficult to debug
 
-<u># Operator</u>
-
-<u>Parentheses</u>
-
 <u>Pre-Defined</u>  
 \- compilation date and time  
 	\_\_DATE\_\_: Mon dd YYYY  
@@ -52,9 +48,10 @@ flowchart
 	\_\_LINE\_\_: line number (at invocation)  
 	\_\_FILE\_\_: filename (at invocation)
 
-## Conditional Compilation
+### Conditional Compilation
 <u>#IF and #ENDIF</u>  
-\- can be used to optionally comment code depending on macro value
+\- can be used to optionally comment code depending on macro value  
+\- see also `#ELIF` and `#ELSE`
 ```c
 #define DEBUG 1
 
@@ -63,6 +60,20 @@ printf("Value of i: %d\n", i);
 #ENDIF
 ```
 
-<u>#IFDEF and #IFNDEF</u>
+<u>#IFDEF and #IFNDEF</u>  
+\- used to check if a macro has been defined
+```c
+#IFNDEF  M1
+#define M1 "hello"
+#ENDIF
+```
 
-<u>#ELIF and #ELSE</u>
+## Makefiles
+```make
+target: dependencies
+	compile command
+```
+
+<u>Usage</u>  
+\- `-c` compiles but will not link  
+\- use `make target` to compile

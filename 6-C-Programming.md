@@ -96,19 +96,59 @@ int arr[length] = {[0] = 1, [2] = 3}
 \- can still initialize directly (as a 2d or 1d array)
 
 ## Strings
+\- null char `\0` marks the end
 
-## Functions
+<u>Literals</u>  
+`char *foo = "bar";`  
+\- double quotes  
+\- escape sequences  
+\- compiler joins two strings next to each other  
+`printf("hello " "world!");`  
+\- $n+1$ bytes (to account for null char)
+
+<u>Literal Operations</u>  
+\- subscription  
+`char ch = "foo"[0];`  
+\- immutable
+
+<u>String Vars</u>  
+`char str[STR_LEN + 1]`  
+\- holds a buffer (allows room for null char)  
+\- if buffer has too much space, it pads with `\0`
+
+<u>Pointers vs Arrays</u>  
+`char arr[LEN];`  is an array of chars  
+`char *ptr;`  points to the start of a string
 
 ## Structs
+\- java object (but not as cool)
 
 ```c title:BuildStruct
 struct p = buildStruct(param1, param2, param3);
 
-struct buildStruct(param1, param2, param3) {
-	struct part p;
+struct newStruct (param1, param2, param3) {
+	struct otherStruct s;
 	p.param1 = param1;
 	p.param2 = param2;
 	p.param3 = param3;
 	return p;
-}
+} optVar1, etc;
 ```
+
+<u>Params</u>  
+\- access with `.paramName`  
+\- called designated initializer  
+\- can perform operations
+
+### Enums
+
+```c
+enum suit {CLUBS, DIAMONDS, HEARTS, SPADES};
+enum dept {RESEARCH = 100, PRODUCTION = 30, SALES = 75};
+
+```
+
+<u>Usage</u>  
+\- similar to `TYPEDEF`  
+\- multiple enum constants can have the same value  
+\- don't put integers, those should be the access values
